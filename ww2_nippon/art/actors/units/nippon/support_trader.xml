@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/nippon/support_trader.pmd</mesh>
+      <textures>
+        <texture file="skeletal/nippon/isuzu_truck.png" name="baseTex"/>
+      </textures>
+      <props>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="mechanical/nippon/support_trader_idle.psa" name="idle" speed="100"/>
+        <animation file="mechanical/nippon/support_trader_walk.psa" name="walk" speed="15"/>
+        <animation file="mechanical/nippon/support_trader_run.psa" name="run" speed="15"/>
+        <animation event="0.05" file="mechanical/nippon/support_trader_attack_ranged.psa" name="attack_ranged" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

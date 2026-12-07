@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/nippon/armour_teke.pmd</mesh>
+      <textures>
+        <texture file="skeletal/nippon/teke.png" name="baseTex"/>
+      </textures>
+      <props>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="mechanical/nippon/armour_teke_idle.psa" name="idle" speed="100"/>
+        <animation file="mechanical/nippon/armour_teke_walk.psa" name="walk" speed="15"/>
+        <animation file="mechanical/nippon/armour_teke_run.psa" name="run" speed="15"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_hero_infantry">
+  <Cost>
+    <BuildTime>50</BuildTime>
+    <Population>0</Population>
+    <Resources>
+      <food>350</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>250</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>400</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>General Tadamichi Kuribayashi</GenericName>
+    <SpecificName>General Tadamichi Kuribayashi</SpecificName>
+    <Classes datatype="tokens">Hero Human Organic Muzzle_rifle</Classes>
+    <Icon>units/nippon/hero_general.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.5</WalkSpeed>
+    <RunMultiplier>1.76</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>4.0</Pierce>
+        <Crush>1.0</Crush>
+        <Hack>3.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>130</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Type 14 Nambu pistol</AttackName>
+      <Damage>
+        <Pierce>40.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>35.0</MaxRange>
+      
+      <PrepareTime>350</PrepareTime>
+      <RepeatTime>800</RepeatTime>
+      <Projectile>
+        <Speed>250.0</Speed>
+        <Spread>1.8</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/jpn_nambu.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+  <Auras datatype="tokens">
+    units/nippon/hero_kuribayashi
+  </Auras>
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <TrainingRestrictions>
+    <Category>Hero</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/nippon/hero_general.xml</Actor>
+  </VisualActor>
+</Entity>

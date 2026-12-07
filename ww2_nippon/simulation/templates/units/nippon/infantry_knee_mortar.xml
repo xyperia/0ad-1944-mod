@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_mortar">
+  <Cost>
+    <BuildTime>18</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>60</food>
+      <wood>25</wood>
+      <stone>0</stone>
+      <metal>60</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>85</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 89 Grenade Discharger</GenericName>
+    <SpecificName>Type 89 Grenade Discharger</SpecificName>
+    <Tooltip>The 'knee mortar': a light, cheap platoon weapon with short range and light shells.</Tooltip>
+    <Classes datatype="tokens">Infantry Ranged Siege Human Organic Muzzle_mortar</Classes>
+    <Icon>units/nippon/infantry_knee_mortar.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.5</WalkSpeed>
+    <RunMultiplier>1.69</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>90</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>50 mm Type 89 grenade discharger</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>110.0</Crush>
+      </Damage>
+      <MaxRange>150.0</MaxRange>
+      <MinRange>20.0</MinRange>
+      <PrepareTime>1000</PrepareTime>
+      <RepeatTime>3000</RepeatTime>
+      <Projectile>
+        <Speed>55.0</Speed>
+        <Spread>7.0</Spread>
+        <Gravity>40</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/howitzer_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>4.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>55.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/mortar.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/nippon/infantry_knee_mortar.xml</Actor>
+  </VisualActor>
+</Entity>

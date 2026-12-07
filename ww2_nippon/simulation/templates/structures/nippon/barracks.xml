@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_barracks">
+  <Cost>
+    <BuildTime>120</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>200</wood>
+      <stone>100</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="15.5" depth="19.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="13.5" depth="17.5"/>
+  </Obstruction>
+  <Health>
+    <Max>2500</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <GenericName>Heisha Barracks</GenericName>
+    <SpecificName>Heisha Barracks</SpecificName>
+    <Classes datatype="tokens">Barracks Military Structure</Classes>
+    <Icon>structures/nippon/barracks.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens" replace="">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/nippon/infantry_rifleman_b
+      units/nippon/infantry_smg
+      units/nippon/infantry_lmg
+      units/nippon/infantry_mg
+      units/nippon/infantry_sniper
+      units/nippon/infantry_at_rocket
+      units/nippon/infantry_at_grenade
+      units/nippon/infantry_knee_mortar
+      units/nippon/infantry_mortar
+      units/nippon/officer_corporal
+      -units/{civ}/infantry_clubman
+      -units/{civ}/infantry_spearman_b
+      -units/{civ}/infantry_pikeman_b
+      -units/{civ}/infantry_maceman_b
+      -units/{civ}/infantry_axeman_b
+      -units/{civ}/infantry_swordsman_b
+      -units/{civ}/infantry_javelineer_b
+      -units/{civ}/infantry_slinger_b
+      -units/{civ}/infantry_archer_b
+      -units/{civ}/champion_infantry_spearman
+      -units/{civ}/champion_infantry_pikeman
+      -units/{civ}/champion_infantry_maceman
+      -units/{civ}/champion_infantry_axeman
+      -units/{civ}/champion_infantry_swordsman
+      -units/{civ}/champion_infantry_javelineer
+      -units/{civ}/champion_infantry_slinger
+      -units/{civ}/champion_infantry_archer
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -unlock_champion_infantry
+      -pair_unlock_champions_sele
+    </Technologies>
+  </Researcher>
+
+
+  <VisualActor>
+    <Actor>structures/nippon/barracks.xml</Actor>
+  </VisualActor>
+</Entity>

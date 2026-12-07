@@ -1,0 +1,13 @@
+{
+	"type": "range",
+	"radius": 60,
+	"affects": ["Infantry", "Vehicle"],
+	"modifications": [
+		{ "value": "Resistance/Entity/Damage/Pierce", "add": 1 },
+		{ "value": "Attack/Ranged/Damage/Pierce", "multiply": 1.10 },
+		{ "value": "Attack/Ranged/Damage/Crush", "multiply": 1.10 }
+	],
+	"auraName": "Iwo Jima Tenacity",
+	"auraDescription": "Units in radius +10% attack damage and +1 pierce resistance (dug-in defence).",
+	"overlayIcon": "art/textures/ui/session/auras/laurel.png"
+}

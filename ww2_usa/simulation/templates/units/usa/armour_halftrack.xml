@@ -21,7 +21,7 @@
     <Phenotype>male</Phenotype>
     <GenericName>M3A1 Halftrack APC</GenericName>
     <SpecificName>M3A1 Halftrack APC</SpecificName>
-    <Classes datatype="tokens">Vehicle Transport Armour Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Vehicle Transport Armour Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/usa/armour_halftrack.png</Icon>
     <Requirements disable=""/>
   </Identity>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>34</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>0</food>
+      <wood>80</wood>
+      <stone>0</stone>
+      <metal>260</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>360</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/nippon/wreck_honi</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 1 Ho-Ni I</GenericName>
+    <SpecificName>Type 1 Ho-Ni I</SpecificName>
+    <Tooltip>Self-propelled 75 mm gun on a Chi-Ha chassis. The whole hull must turn to aim, but it hits hard.</Tooltip>
+    <Classes datatype="tokens">Vehicle Tank AntiTank Armour Mechanical Muzzle_cannon_75mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/nippon/armour_honi.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.5</WalkSpeed>
+    <RunMultiplier>1.35</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>36.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>30.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>75 mm Type 90 gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>250</Crush>
+      </Damage>
+      <MaxRange>145.0</MaxRange>
+      
+      <PrepareTime>600</PrepareTime>
+      <RepeatTime>5200</RepeatTime>
+      <Projectile>
+        <Speed>215.0</Speed>
+        <Spread>1.4</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_75mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.9</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>4.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>50</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/japanese/tank/tank_select.xml</select>
+      <order_walk>voice/japanese/tank/tank_move.xml</order_walk>
+      <order_attack>voice/japanese/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/japanese/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/jpn_75mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>12.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/nippon/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/nippon/armour_honi.xml</Actor>
+  </VisualActor>
+</Entity>

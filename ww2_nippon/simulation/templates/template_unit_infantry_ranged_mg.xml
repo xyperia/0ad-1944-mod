@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Medium Machine Gun</AttackName>
+      <Damage>
+        <Pierce>60.0</Pierce>
+      </Damage>
+      <MaxRange>120</MaxRange>
+      <PrepareTime>1200</PrepareTime>
+      <RepeatTime>250</RepeatTime>
+      <Projectile>
+        <Speed>400</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="1.5"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+      </Projectile>
+    </Ranged>
+  </Attack>
+</Entity>

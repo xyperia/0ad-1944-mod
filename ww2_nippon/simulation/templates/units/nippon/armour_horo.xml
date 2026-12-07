@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_siege">
+  <Cost>
+    <BuildTime>46</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>120</wood>
+      <stone>0</stone>
+      <metal>380</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>320</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/nippon/wreck_horo</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 4 Ho-Ro</GenericName>
+    <SpecificName>Type 4 Ho-Ro</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Siege Artillery Armour Mechanical Muzzle_cannon_105mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/nippon/armour_horo.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.5</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>34.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>28.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>110</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>15 cm Type 38 howitzer</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>330</Crush>
+      </Damage>
+      <MaxRange>260.0</MaxRange>
+      <MinRange>50.0</MinRange>
+      <PrepareTime>1600</PrepareTime>
+      <RepeatTime>9000</RepeatTime>
+      <Projectile>
+        <Speed>70.0</Speed>
+        <Spread>14.0</Spread>
+        <Gravity>35</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/howitzer_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_large.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.2</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>11.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>130</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/japanese/tank/tank_select.xml</select>
+      <order_walk>voice/japanese/tank/tank_move.xml</order_walk>
+      <order_attack>voice/japanese/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/japanese/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/howitzer_105mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_large.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>6.5</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>20.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/nippon/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/nippon/armour_horo.xml</Actor>
+  </VisualActor>
+</Entity>

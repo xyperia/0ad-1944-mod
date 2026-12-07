@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>24</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>0</food>
+      <wood>140</wood>
+      <stone>0</stone>
+      <metal>170</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>800</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 1 Auxiliary Subchaser</GenericName>
+    <SpecificName>Type 1 Auxiliary Subchaser</SpecificName>
+    <Tooltip>Fast patrol craft with a 25 mm twin cannon, effective against small craft, infantry on the shore and aircraft.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Icon>units/nippon/ship_subchaser.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>20.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>30.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>30.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>25 mm Type 96 twin cannon</AttackName>
+      <Damage>
+        <Pierce>95.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>120.0</MaxRange>
+      
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>170</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.8</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+
+
+  <Footprint replace="">
+    <Square width="5.0" depth="26.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>2</Max>
+  </GarrisonHolder>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/jpn_20mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/nippon/ship_subchaser.xml</Actor>
+  </VisualActor>
+</Entity>

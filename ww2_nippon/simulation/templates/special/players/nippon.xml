@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <EntityLimits>
+    <Limits>
+      <Corporal>10</Corporal>
+      <Sergeant>6</Sergeant>
+      <Lieutenant>3</Lieutenant>
+      <Hero>1</Hero>
+      <ChiNu>4</ChiNu>
+      <Airstrip>2</Airstrip>
+    </Limits>
+  </EntityLimits>
+  <Identity>
+    <Civ>nippon</Civ>
+    <GenericName>Imperial Japan 1944</GenericName>
+    <History>The Imperial Japanese Army (Teikoku Rikugun) and Navy (Teikoku Kaigun) of 1944: tenacious infantry sections of Type 99 rifles, Type 99 light and Type 92 heavy machine guns, grenade dischargers and Type 4 anti-tank rockets, light and medium tanks from the Ha-Go to the Chi-Nu, towed guns and howitzers, landing craft and gunboats, and a forward airstrip whose Ki-43 Hayabusa fighters and Ki-51 dive bombers fly strafing and bombing missions on call.</History>
+    <Icon>emblems/emblem_nippon.png</Icon>
+  </Identity>
+</Entity>

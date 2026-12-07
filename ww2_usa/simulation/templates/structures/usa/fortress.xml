@@ -23,7 +23,7 @@
     <Civ>usa</Civ>
     <GenericName>Command Bunker</GenericName>
     <SpecificName>Command Bunker</SpecificName>
-    <Classes datatype="tokens">Fortress CivCentre Military Structure Muzzle_auto</Classes>
+    <Classes datatype="tokens">Fortress CivCentre Military Structure AntiAir Muzzle_auto</Classes>
     <Icon>structures/usa/fortress.png</Icon>
   </Identity>
   <Trainer>

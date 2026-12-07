@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>structural/nippon/airstrip.pmd</mesh>
+      <textures>
+        <texture file="structural/nippon/airstrip.png" name="baseTex"/>
+        <texture file="structural/nippon/airstrip_norm.png" name="normTex"/>
+        <texture file="structural/nippon/airstrip_spec.png" name="specTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>player_trans_norm_spec.xml</material>
+</actor>

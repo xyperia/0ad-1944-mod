@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Rifle</AttackName>
+      <Damage>
+        <Pierce>80.0</Pierce>
+      </Damage>
+      <MaxRange>100</MaxRange>
+      <PrepareTime>500</PrepareTime>
+      <RepeatTime>1500</RepeatTime>
+      <Projectile>
+        <Speed>400</Speed>
+        <Spread>1.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+      </Projectile>
+    </Ranged>
+  </Attack>
+  <Identity>
+    <Classes datatype="tokens">Human Organic CitizenSoldier</Classes>
+  </Identity>
+</Entity>

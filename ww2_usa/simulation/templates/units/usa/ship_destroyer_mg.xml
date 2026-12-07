@@ -20,7 +20,7 @@
     <GenericName>Destroyer (.50 cal BMG)</GenericName>
     <SpecificName>Destroyer (.50 cal BMG)</SpecificName>
     <Tooltip>.50 cal Browning machine gun: unlimited ammunition. Can switch back to its 3-inch anti-tank gun. Keeps firing while under way. Carries up to 5 infantry.</Tooltip>
-    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Ship Warship Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/usa/ship_destroyer_mg.png</Icon>
     <Requirements disable=""/>
   </Identity>

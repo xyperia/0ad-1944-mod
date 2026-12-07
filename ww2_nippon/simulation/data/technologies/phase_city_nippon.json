@@ -1,0 +1,33 @@
+{
+	"genericName": "Division Phase",
+	"specificName": {
+		"nippon": "Shidan"
+	},
+	"description": "The Rentai becomes a Shidan (division) with tank yards, a navy, a forward airstrip and a command bunker.",
+	"cost": {
+		"wood": 500,
+		"metal": 500
+	},
+	"requirements": {
+		"entity": {
+			"class": "Town",
+			"number": 2
+		}
+	},
+	"requirementsTooltip": "Requires 2 Town Structures.",
+	"supersedes": "phase_town_nippon",
+	"replaces": [
+		"phase_city"
+	],
+	"icon": "city_phase.png",
+	"researchTime": 45,
+	"tooltip": "Advance to Shidan Phase, unlocking the Tank Yard, Kaigun Naval Base, Airstrip and Command Bunker.",
+	"modifications": [
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.15,
+			"affects": "Structure"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_phase.xml"
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Rocket Launcher</AttackName>
+      <Damage>
+        <Crush>300.0</Crush>
+      </Damage>
+      <MaxRange>70</MaxRange>
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6000</RepeatTime>
+      <Projectile>
+        <Speed>80</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>10</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bazooka_rocket.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.8</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>1.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>150.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+</Entity>

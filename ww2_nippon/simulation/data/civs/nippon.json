@@ -1,0 +1,86 @@
+{
+    "Code": "nippon",
+    "Culture": "ww2",
+    "Music": [
+        {
+            "File": "Kimigayo_March.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "Gunkan_March.ogg",
+            "Type": "battle"
+        }
+    ],
+    "CivBonuses": [
+        {
+            "Name": "Bushido Spirit",
+            "History": "Japanese soldiers were taught to fight to the last, and the garrisons of Iwo Jima and Okinawa held on long after their positions were hopeless.",
+            "Description": "Infantry are cheap and resilient; General Tadamichi Kuribayashi leads the defence of the line."
+        },
+        {
+            "Name": "Combined Arms Airfields",
+            "History": "The Army Air Force flew Ki-43 Hayabusa fighters and Ki-51 Sonia attack aircraft from improvised forward strips in support of the ground troops.",
+            "Description": "Build an Airstrip to call Bomb missions and Gun support on any location you can see; the planes fly from the runway and land again."
+        },
+        {
+            "Name": "Small Unit Tactics",
+            "History": "Light machine guns, grenade dischargers and infiltration were the backbone of the Japanese infantry section.",
+            "Description": "Promote veteran soldiers to Gocho, Gunso and Shoi for tactical auras."
+        }
+    ],
+    "WallSets": [
+        "structures/nippon/wallset_sandbag",
+        "structures/wallset_palisade"
+    ],
+    "StartEntities": [
+        {
+            "Template": "structures/nippon/civil_centre"
+        },
+        {
+            "Template": "units/nippon/combat_engineer",
+            "Count": 4
+        },
+        {
+            "Template": "units/nippon/infantry_rifleman_b",
+            "Count": 4
+        }
+    ],
+    "AINames": [
+        "Tadamichi Kuribayashi",
+        "Tomoyuki Yamashita",
+        "Masaharu Homma",
+        "Mitsuru Ushijima",
+        "Hitoshi Imamura",
+        "Shunroku Hata",
+        "Yasuji Okamura",
+        "Rikichi Tsukada",
+        "Isamu Yokoyama",
+        "Kenji Doihara"
+    ],
+    "SkirmishReplacements": {
+        "skirmish/units/default_cavalry": "units/nippon/armour_hago",
+        "skirmish/units/default_infantry_melee_b": "units/nippon/infantry_smg",
+        "skirmish/units/default_infantry_ranged_b": "units/nippon/infantry_rifleman_b",
+        "skirmish/units/default_support_civilian": "units/nippon/combat_engineer",
+        "skirmish/units/default_support_female_citizen": "units/nippon/combat_engineer",
+        "skirmish/units/default_siege_ram": "units/nippon/armour_chiha",
+        "skirmish/units/default_ship_scout": "units/nippon/ship_toku",
+        "skirmish/units/default_ship_arrow": "units/nippon/ship_subchaser",
+        "skirmish/structures/default_house_10": "structures/{civ}/house",
+        "skirmish/structures/default_house_5": "structures/{civ}/house",
+        "skirmish/structures/default_outpost": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_sentry_tower": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+        "skirmish/structures/default_barracks": "structures/{civ}/barracks",
+        "skirmish/structures/default_arsenal": "structures/{civ}/arsenal",
+        "skirmish/structures/default_civil_centre": "structures/{civ}/civil_centre",
+        "skirmish/structures/default_farmstead": "structures/{civ}/farmstead",
+        "skirmish/structures/default_field": "structures/{civ}/field",
+        "skirmish/structures/default_forge": "structures/{civ}/forge",
+        "skirmish/structures/default_fortress": "structures/{civ}/fortress",
+        "skirmish/structures/default_market": "structures/{civ}/market",
+        "skirmish/structures/default_storehouse": "structures/{civ}/storehouse",
+        "skirmish/structures/default_temple": "structures/{civ}/temple"
+    },
+    "SelectableInGameSetup": true
+}

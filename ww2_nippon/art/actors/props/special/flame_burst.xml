@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <group>
+    <variant name="FlameBurst">
+      <particles file="ww2/flame_burst.xml"/>
+    </variant>
+  </group>
+</actor>

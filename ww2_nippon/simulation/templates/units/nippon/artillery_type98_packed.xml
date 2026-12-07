@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>0</food>
+      <wood>70</wood>
+      <stone>0</stone>
+      <metal>140</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>240</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 98 20 mm AA Cannon (Packed)</GenericName>
+    <SpecificName>Type 98 20 mm AA Cannon (Packed)</SpecificName>
+    <Classes datatype="tokens">Siege Artillery Mechanical AntiAir</Classes>
+    <Icon>units/nippon/artillery_type98_packed.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>15.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>20 mm Type 98 AA cannon</AttackName>
+      <Damage>
+        <Pierce>92.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>130.0</MaxRange>
+      
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>150</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.6</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+
+  <Pack>
+    <Entity>units/nippon/artillery_type98</Entity>
+    <Time>4000</Time>
+    <State>packed</State>
+  </Pack>
+  <VisualActor>
+    <Actor>units/nippon/artillery_type98_packed.xml</Actor>
+  </VisualActor>
+</Entity>

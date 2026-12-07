@@ -2,7 +2,7 @@
 
 ## Spring: 1944 Project
 
-The models, textures, animations and WWII audio in both mods are adapted from the open-source **Spring: 1944** project (https://spring1944.net / https://github.com/spring1944).
+The models, textures, animations and WWII audio in all mods are adapted from the open-source **Spring: 1944** project (https://spring1944.net / https://github.com/spring1944).
 
 ### Developers and artists
 - **Nemo**: Lead Developer (Game Design, Balance, Animation, Scripting, Writing)
@@ -15,6 +15,11 @@ The models, textures, animations and WWII audio in both mods are adapted from th
 - Contributors: Dash_Riprock, Rattle, Quantum, Gnomre, Zsinj, Hootie, Felix, Neuralize, Secure, Peet, Snipawolf, Journier, Kartoffel200, bobthedinosaur, ash2life, N3mesis.
 
 ## Sound and music
+
+### Imperial Japan 1944 (`ww2_nippon`)
+- Japanese small arms, cannons and aircraft cannon from the Spring: 1944 sound library (`JPN_*`).
+- Japanese voice clips: the three Spring: 1944 clips (`JPN_GEN_OK1/2`, `JPN_GEN_SELECT1`), re-used for every voice action.
+- Music: public-domain recordings from Wikimedia Commons: Kimigayo and Kimigayo March (1909 recording) and Gunkan Koshinkyoku (1913 recording by Fumiko Nosho, composed by Tokichi Setoguchi).
 
 ### Shared
 - Generic death, building collapse and ricochet sounds referenced from the 0 A.D. Public mod (Wildfire Games).
@@ -49,13 +54,22 @@ The models, textures, animations and WWII audio in both mods are adapted from th
 - Headquarters and Command Bunker: Spring: 1944 `GERHQBunker` / `GERBarracksBunker` geometry with new baked textures (board-formed concrete, armoured cupolas).
 - Naval Base, Feldlazarett, Unterstand tent, MG-Bunker, watchtower and props: scripted in Blender for this mod (`blender_bakes.py`, `blender_models.py`), AI-assisted.
 
+### Imperial Japan 1944 (`ww2_nippon`)
+- Infantry, tanks, guns, trucks, boats and the Ki-43 and Ki-51 aircraft: Spring: 1944 `JPN*` models and textures. HQ, barracks, tank and gun yards, tents and storage: Spring: 1944 `JPN*` buildings.
+- Command Bunker: Spring: 1944 `GERBarracksBunker` geometry with new baked textures.
+- Airstrip, Naval Base, Field Hospital, MG Bunker, watchtower and props: scripted in Blender for this mod (`blender_bakes.py`, `blender_models.py`), AI-assisted.
+
 ### Shared
-- Naval Base rubble and foundations in both mods are the 0 A.D. Public mod's dock ones (Wildfire Games), referenced by path.
-- Muzzle flashes, tracers, impact and click sounds, components and the Petra patches form the shared layer used by both mods.
+- Naval Base rubble and foundations in all mods are the 0 A.D. Public mod's dock ones (Wildfire Games), referenced by path.
+- Muzzle flashes, tracers, impact and click sounds, components and the Petra patches form the shared layer used by all mods.
 
 ## Wehrmacht symbol policy
 
 Recognition marks are the Balkenkreuz only. The Spring: 1944 army-eagle badges and ensigns that carry party symbols were painted out or redrawn; this faction represents the Heer and Kriegsmarine only.
+
+## Imperial Japan symbol policy
+
+Markings are historical: the Hinomaru roundel on aircraft and vehicles and the Rising Sun on the headquarters, ensigns and army flag, as in Spring: 1944.
 
 ## Mod authorship and pipeline
 

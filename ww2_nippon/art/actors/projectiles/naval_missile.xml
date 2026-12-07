@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Missile">
+      <mesh>projectiles/naval_missile.pmd</mesh>
+      <textures>
+        <texture file="props/ww2/naval_missile.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/rocket_smoke.xml" attachpoint="smoke"/>
+      </props>
+    </variant>
+  </group>
+  <material>default.xml</material>
+</actor>

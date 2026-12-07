@@ -1,13 +1,14 @@
 # 0 A.D. 1944: WWII Faction Mods for 0 A.D. 0.28.0
 
-Two World War II faction mods for **0 A.D. Alpha 28 (0.28.0)**:
+Three World War II faction mods for **0 A.D. Alpha 28 (0.28.0)**:
 
 | Folder | Mod | Civ code | Faction |
 |---|---|---|---|
 | [`ww2_usa/`](ww2_usa) | WWII: US Army 1944 | `usa` | United States Army, 1944 |
 | [`ww2_wehrmacht/`](ww2_wehrmacht) | WWII: Wehrmacht 1944 | `wehrmacht` | German Army (Heer) and Navy (Kriegsmarine), 1944 |
+| [`ww2_nippon/`](ww2_nippon) | WWII: Imperial Japan 1944 | `nippon` | Imperial Japanese Army, Navy and Army Air Force, 1944 (Airstrip with Bomb mission and Gun support) |
 
-Both share the `ww2` culture and include skeletal animations, bullet tracers, ballistic damage, NCO squad auras, motorised armour, towed guns, naval units and Petra AI support. Each mod works on its own, and both can be enabled together so the two factions can fight each other.
+All three share the `ww2` culture and include skeletal animations, bullet tracers, ballistic damage, NCO squad auras, motorised armour, towed guns, naval units and Petra AI support. Each mod works on its own, and any of them can be enabled together so the factions can fight each other.
 
 ---
 
@@ -98,7 +99,7 @@ Recognition marks are the Balkenkreuz only. The faction represents the Heer and 
 US Army vs. Wehrmacht, both played by Petra:
 
 ```bash
-"/Applications/0 A.D..app/Contents/MacOS/pyrogenesis" -mod=public -mod=ww2_usa -mod=ww2_wehrmacht -autostart="random/mainland" -autostart-seed=1944 -autostart-players=2 -autostart-civ=1:usa -autostart-civ=2:wehrmacht -autostart-ai=1:petra -autostart-ai=2:petra -autostart-player=1
+"/Applications/0 A.D..app/Contents/MacOS/pyrogenesis" -mod=public -mod=ww2_usa -mod=ww2_wehrmacht -mod=ww2_nippon -autostart="random/mainland" -autostart-seed=1944 -autostart-players=2 -autostart-civ=1:usa -autostart-civ=2:wehrmacht -autostart-ai=1:petra -autostart-ai=2:petra -autostart-player=1
 ```
 
 To run a single faction, load only its mod and set the other player to a base civ such as `rome`.
@@ -107,7 +108,7 @@ To run a single faction, load only its mod and set the other player to a base ci
 
 ## 🔗 Shared layer
 
-Both mods ship the same *shared layer* (components, GUI hooks, muzzle flashes, tracers, impact sounds, Petra patches), byte-identical and listed in each mod's `ww2_shared.manifest`. Either mod can be loaded alone, or both together in any order, without conflicts. Do not edit a shared file in only one mod: the two copies must stay identical.
+All mods ship the same *shared layer* (components including the Airstrip aircraft, GUI hooks, the anti-aircraft rule, muzzle flashes, tracers, impact sounds, Petra patches), byte-identical and listed in each mod's `ww2_shared.manifest`. Either mod can be loaded alone, or together in any order, without conflicts. Do not edit a shared file in only one mod: the copies must stay identical.
 
 ---
 

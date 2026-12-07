@@ -23,7 +23,7 @@
     <Civ>wehrmacht</Civ>
     <GenericName>Gefechtsstand</GenericName>
     <SpecificName>Gefechtsstand</SpecificName>
-    <Classes datatype="tokens">Fortress CivCentre Military Structure Muzzle_auto</Classes>
+    <Classes datatype="tokens">Fortress CivCentre Military Structure AntiAir Muzzle_auto</Classes>
     <Icon>structures/wehrmacht/fortress.png</Icon>
   </Identity>
   <Trainer>

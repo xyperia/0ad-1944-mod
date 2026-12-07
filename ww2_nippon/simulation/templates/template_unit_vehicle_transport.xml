@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Identity>
+    <Requirements disable=""/>
+    <Classes datatype="tokens">Vehicle Transport Armour Mechanical</Classes>
+  </Identity>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <Footprint replace="">
+    <Square width="5.0" depth="9.0"/>
+    <Height>3.5</Height>
+  </Footprint>
+  <Obstruction>
+    <Unit/>
+  </Obstruction>
+  <GarrisonHolder>
+    <Max>10</Max>
+    <List datatype="tokens">Infantry Support</List>
+    <EjectClassesOnDestroy datatype="tokens">Infantry Support</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>2</LoadingRange>
+    <EjectHealth>0.1</EjectHealth>
+  </GarrisonHolder>
+</Entity>

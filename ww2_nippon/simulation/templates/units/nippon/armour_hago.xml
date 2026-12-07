@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>0</food>
+      <wood>60</wood>
+      <stone>0</stone>
+      <metal>140</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>300</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/nippon/wreck_hago</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 95 Ha-Go</GenericName>
+    <SpecificName>Type 95 Ha-Go</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Armour Mechanical Muzzle_cannon_37mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/nippon/armour_hago.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>11.0</WalkSpeed>
+    <RunMultiplier>1.36</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>26.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>20.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>105</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>37 mm Type 94 tank gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>120</Crush>
+      </Damage>
+      <MaxRange>110.0</MaxRange>
+      
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>3200</RepeatTime>
+      <Projectile>
+        <Speed>250.0</Speed>
+        <Spread>2.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_37mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.6</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>2.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>28</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <VehicleTurret>
+    <Template>units/nippon/armour_hago_turret</Template>
+    <Offset x="0.3484" y="3.4606" z="0.1393"/>
+  </VehicleTurret>
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/japanese/tank/tank_select.xml</select>
+      <order_walk>voice/japanese/tank/tank_move.xml</order_walk>
+      <order_attack>voice/japanese/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/japanese/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/jpn_75mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>12.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/nippon/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/nippon/armour_hago.xml</Actor>
+  </VisualActor>
+</Entity>

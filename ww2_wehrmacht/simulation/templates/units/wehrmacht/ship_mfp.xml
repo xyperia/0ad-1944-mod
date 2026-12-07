@@ -20,7 +20,7 @@
     <GenericName>Marinefährprahm Type B</GenericName>
     <SpecificName>Marinefährprahm Type B</SpecificName>
     <Tooltip>MFP landing barge. Carries up to 20 infantry across water and covers the landing with its 3.7 cm and 2 cm flak guns.</Tooltip>
-    <Classes datatype="tokens">Ship Warship Transport Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Ship Warship Transport Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/wehrmacht/ship_mfp.png</Icon>
     <Requirements disable=""/>
   </Identity>

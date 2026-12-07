@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_civil_centre">
+  <Cost>
+    <BuildTime>250</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>300</wood>
+      <stone>200</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="16.0" depth="15.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="14.0" depth="13.5"/>
+  </Obstruction>
+  <Health>
+    <Max>5000</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <GenericName>Shireibu Headquarters</GenericName>
+    <SpecificName>Shireibu Headquarters</SpecificName>
+    <Classes datatype="tokens">CivilCentre Civic Structure</Classes>
+    <Icon>structures/nippon/civil_centre.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/nippon/combat_engineer
+      units/nippon/infantry_rifleman_b
+      -units/{native}/support_civilian
+    </Entities>
+  </Trainer>
+
+
+  <VisualActor>
+    <Actor>structures/nippon/civil_centre.xml</Actor>
+  </VisualActor>
+</Entity>

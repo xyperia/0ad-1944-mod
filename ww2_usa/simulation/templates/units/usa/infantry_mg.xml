@@ -19,7 +19,7 @@
     <Phenotype>male</Phenotype>
     <GenericName>Machine Gunner</GenericName>
     <SpecificName>Machine Gunner</SpecificName>
-    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic Muzzle_auto</Classes>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic AntiAir Muzzle_auto</Classes>
     <Icon>units/usa/infantry_mg.png</Icon>
     <Requirements disable=""/>
   </Identity>

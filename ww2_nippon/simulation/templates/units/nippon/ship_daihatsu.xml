@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>24</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>150</wood>
+      <stone>0</stone>
+      <metal>80</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>700</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Daihatsu Landing Craft</GenericName>
+    <SpecificName>Daihatsu Landing Craft</SpecificName>
+    <Tooltip>Landing barge. Carries up to 25 infantry across water; it has no weapons of its own.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Transport Mechanical</Classes>
+    <Icon>units/nippon/ship_daihatsu.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>13.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>30.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>30.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack disable=""/>
+
+
+
+
+  <Footprint replace="">
+    <Square width="5.5" depth="30.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>25</Max>
+  </GarrisonHolder>
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/nippon/ship_daihatsu.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_bar">
+  <Cost>
+    <BuildTime>18</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>75</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>60</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Type 99 LMG Gunner</GenericName>
+    <SpecificName>Type 99 LMG Gunner</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic Muzzle_auto</Classes>
+    <Icon>units/nippon/infantry_lmg.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.0</WalkSpeed>
+    <RunMultiplier>1.86</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>90</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Type 99 light machine gun</AttackName>
+      <Damage>
+        <Pierce>62.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>100.0</MaxRange>
+      
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>220</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.8</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/jpn_type99_lmg.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/nippon/infantry_lmg.xml</Actor>
+  </VisualActor>
+</Entity>

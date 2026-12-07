@@ -20,7 +20,7 @@
     <GenericName>Landing Craft Infantry (Large)</GenericName>
     <SpecificName>Landing Craft Infantry (Large)</SpecificName>
     <Tooltip>LCI(L) landing craft. Carries up to 20 infantry across water and covers the landing with twin .50 cal machine guns.</Tooltip>
-    <Classes datatype="tokens">Ship Warship Transport Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Ship Warship Transport Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/usa/ship_lci.png</Icon>
     <Requirements disable=""/>
   </Identity>

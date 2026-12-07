@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_aircraft_ww2">
+  <Cost>
+    <BuildTime>1</BuildTime>
+    <Population>0</Population>
+    <Resources>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>250</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <Lang>japanese</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Ki-43 Hayabusa</GenericName>
+    <SpecificName>Ki-43 Hayabusa</SpecificName>
+    <Tooltip>Nakajima Ki-43 Hayabusa ('Oscar'): agile fighter flying the Gun support missions of an Airstrip.</Tooltip>
+    <Classes datatype="tokens">Aircraft</Classes>
+    <Icon>units/nippon/aircraft_ki43.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>20.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/nippon/aircraft_ki43.xml</Actor>
+  </VisualActor>
+</Entity>

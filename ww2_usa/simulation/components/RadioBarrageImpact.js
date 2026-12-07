@@ -40,6 +40,33 @@ RadioBarrageImpact.prototype.Impact = function(data)
 };
 
 /**
+ * One burst of a strafing run (AirstrikePlane.js): small splash of Pierce (and a little Crush), much stronger
+ * against infantry than against anything else.
+ * @param {Object} data - { position, projectileId, attacker, attackerOwner, radius, pierce, crush, infantryMultiplier, sound }
+ */
+RadioBarrageImpact.prototype.Strafe = function(data)
+{
+	if (data.sound)
+		Engine.QueryInterface(SYSTEM_ENTITY, IID_SoundManager).PlaySoundGroupAtPosition(data.sound, data.position);
+
+	AttackHelper.CauseDamageOverArea({
+		"type": "Strafe",
+		"attackData": {
+			"Damage": { "Pierce": data.pierce, "Crush": data.crush },
+			"Bonuses": { "Infantry": { "Classes": "Infantry", "Multiplier": data.infantryMultiplier } }
+		},
+		"attacker": data.attacker,
+		"attackerOwner": data.attackerOwner,
+		"origin": Vector2D.from3D(data.position),
+		"radius": data.radius,
+		"shape": "Circular",
+		"friendlyFire": false
+	});
+
+	Engine.QueryInterface(SYSTEM_ENTITY, IID_ProjectileManager).RemoveProjectile(data.projectileId);
+};
+
+/**
  * Launch time of a naval fire-support strike (see NavalStrike.js), run here so a ship sunk during the countdown is
  * noticed: the strike is called off (the marker goes with it) instead of silently never coming.
  * @param {Object} data - { ship, owner, x, z, marker }

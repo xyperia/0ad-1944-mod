@@ -20,7 +20,7 @@
     <GenericName>MAL (Flakvierling)</GenericName>
     <SpecificName>MAL (Flakvierling)</SpecificName>
     <Tooltip>Quadruple 2 cm Flakvierling: unlimited ammunition. Can switch back to its 10.5 cm gun. Keeps firing while under way. Carries up to 5 infantry.</Tooltip>
-    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Ship Warship Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/wehrmacht/ship_mal_flak.png</Icon>
     <Requirements disable=""/>
   </Identity>

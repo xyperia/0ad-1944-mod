@@ -1,0 +1,33 @@
+{
+	"genericName": "Regiment Phase",
+	"specificName": {
+		"nippon": "Rentai"
+	},
+	"description": "The Chutai grows into a Rentai (regiment), with barracks, supply tunnels, gun yards and field hospitals of its own.",
+	"cost": {
+		"food": 300,
+		"wood": 300
+	},
+	"requirements": {
+		"entity": {
+			"class": "Village",
+			"number": 4
+		}
+	},
+	"requirementsTooltip": "Requires 4 Village Structures.",
+	"supersedes": "phase_village",
+	"replaces": [
+		"phase_town"
+	],
+	"icon": "town_phase.png",
+	"researchTime": 25,
+	"tooltip": "Advance to Rentai Phase, unlocking the Heisha Barracks, Supply Tunnel Depot, Gun Yard, Field Hospital and MG Bunker.",
+	"modifications": [
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.15,
+			"affects": "Structure"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_phase.xml"
+}

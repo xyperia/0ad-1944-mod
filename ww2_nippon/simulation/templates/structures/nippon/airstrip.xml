@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_barracks">
+  <Cost>
+    <BuildTime>160</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>400</wood>
+      <stone>100</stone>
+      <metal>300</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="22.0" depth="80.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="22.0" depth="80.0"/>
+  </Obstruction>
+  <Health>
+    <Max>3000</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <GenericName>Airstrip</GenericName>
+    <SpecificName>Airstrip</SpecificName>
+    <Classes datatype="tokens">Airstrip Military Structure</Classes>
+    <Icon>structures/nippon/airstrip.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens" replace="">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      -units/{civ}/infantry_clubman
+      -units/{civ}/infantry_spearman_b
+      -units/{civ}/infantry_pikeman_b
+      -units/{civ}/infantry_maceman_b
+      -units/{civ}/infantry_axeman_b
+      -units/{civ}/infantry_swordsman_b
+      -units/{civ}/infantry_javelineer_b
+      -units/{civ}/infantry_slinger_b
+      -units/{civ}/infantry_archer_b
+      -units/{civ}/champion_infantry_spearman
+      -units/{civ}/champion_infantry_pikeman
+      -units/{civ}/champion_infantry_maceman
+      -units/{civ}/champion_infantry_axeman
+      -units/{civ}/champion_infantry_swordsman
+      -units/{civ}/champion_infantry_javelineer
+      -units/{civ}/champion_infantry_slinger
+      -units/{civ}/champion_infantry_archer
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -unlock_champion_infantry
+      -pair_unlock_champions_sele
+    </Technologies>
+  </Researcher>
+  <Researcher disable=""/>
+  <BuildRestrictions>
+    <Category>Airstrip</Category>
+  </BuildRestrictions>
+  <Airstrike>
+    <RunwayLength>78</RunwayLength>
+    <Bomb>
+      <Plane>units/nippon/aircraft_ki51</Plane>
+      <Count>3</Count>
+      <Cost>
+        <food>0</food>
+        <wood>0</wood>
+        <stone>0</stone>
+        <metal>250</metal>
+      </Cost>
+      <Cooldown>90000</Cooldown>
+      <Delay>6000</Delay>
+      <Bombs>3</Bombs>
+      <BlastRadius>17.0</BlastRadius>
+      <Crush>520.0</Crush>
+      <Spread>16.0</Spread>
+    </Bomb>
+    <Guns>
+      <Plane>units/nippon/aircraft_ki43</Plane>
+      <Count>3</Count>
+      <Cost>
+        <food>0</food>
+        <wood>0</wood>
+        <stone>0</stone>
+        <metal>150</metal>
+      </Cost>
+      <Cooldown>60000</Cooldown>
+      <Delay>5000</Delay>
+      <Passes>2</Passes>
+      <Interval>180</Interval>
+      <Radius>6.0</Radius>
+      <Pierce>38.0</Pierce>
+      <Crush>2.0</Crush>
+      <InfantryMultiplier>4.0</InfantryMultiplier>
+      <Spread>12.0</Spread>
+    </Guns>
+  </Airstrike>
+
+
+  <VisualActor>
+    <Actor>structures/nippon/airstrip.xml</Actor>
+  </VisualActor>
+</Entity>

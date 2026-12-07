@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <group>
+    <variant frequency="1" name="Shell">
+      <mesh>projectiles/howitzer_shell.pmd</mesh>
+      <textures>
+        <texture file="particles/bullet_tracer.png" name="baseTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>basic_trans.xml</material>
+</actor>

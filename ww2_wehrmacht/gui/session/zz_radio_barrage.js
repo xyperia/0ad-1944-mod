@@ -3,10 +3,14 @@
  * left click on the map sends the "radio-barrage" command (see simulation/components/RadioBarrage.js).
  * "Naval Missile Strike" works the same way with the "naval-strike" command (NavalStrike.js); its button is
  * disabled while the player has no fire-support ship afloat or all of them are reloading.
+ * The Airstrip's "Bomb mission" and "Gun support" buttons work the same way with the "airstrike" command.
  * Loaded after unit_actions.js (zz_ prefix), so it can extend the action tables.
  */
 const ACTION_RADIO_BARRAGE = 7;
 const ACTION_NAVAL_STRIKE = 8;
+// Airstrip missions (simulation/components/Airstrike.js)
+const ACTION_AIRSTRIKE_BOMB = 9;
+const ACTION_AIRSTRIKE_GUNS = 10;
 
 function isRadioSpotter(entState)
 {
@@ -43,6 +47,100 @@ table["radio-barrage"] = {
 			};
 		},
 		"specificness": 1
+	};
+}
+
+function isAirstrip(entState)
+{
+	return !!(entState && entState.airstrike);
+}
+
+/** Ground-target action of the airstrip missions: arm with a panel button, then click the map. */
+function installAirstrikeAction(table)
+{
+	table["airstrike"] = {
+		"execute": function(position, action, selection, queued, pushFront)
+		{
+			Engine.PostNetworkCommand({
+				"type": "airstrike",
+				"entities": selection,
+				"mission": action.mission,
+				"x": position.x,
+				"z": position.z
+			});
+
+			DrawTargetMarker(position);
+			return true;
+		},
+		"preSelectedActionCheck": function(target, selection)
+		{
+			const mission = preSelectedAction == ACTION_AIRSTRIKE_BOMB ? "bomb" :
+				preSelectedAction == ACTION_AIRSTRIKE_GUNS ? "guns" : undefined;
+			if (!mission)
+				return false;
+
+			const ent = selection.find(e => isAirstrip(GetEntityState(e)));
+			return ent !== undefined && {
+				"type": "airstrike",
+				"mission": mission,
+				"cursor": "action-attack",
+				"target": target,
+				"firstAbleEntity": ent
+			};
+		},
+		"specificness": 1
+	};
+}
+
+const g_AirstrikeCommands = {
+	"bomb": {
+		"name": markForTranslation("Bomb Mission"),
+		"icon": "airstrike_bomb.png",
+		"description": markForTranslation("Bombers take off from the airstrip and carpet-bomb a target inside your line of sight. The bombs deal massive damage to buildings and troops over a large area."),
+		"action": ACTION_AIRSTRIKE_BOMB
+	},
+	"guns": {
+		"name": markForTranslation("Gun Support"),
+		"icon": "airstrike_guns.png",
+		"description": markForTranslation("Fighters take off from the airstrip and strafe a target inside your line of sight. Lethal to infantry, but only light damage to buildings."),
+		"action": ACTION_AIRSTRIKE_GUNS
+	}
+};
+
+function getAirstrikeInfo(entStates, mission)
+{
+	const strips = entStates.filter(isAirstrip);
+	if (!strips.length)
+		return false;
+
+	// The first idle airstrip takes the mission, so the button waits only while every airstrip is busy
+	const ready = strips.find(state => !state.airstrike.airborne && !state.airstrike.remaining);
+	const status = (ready || strips[0]).airstrike;
+	const details = status.missions[mission];
+	const command = g_AirstrikeCommands[mission];
+
+	let state;
+	if (ready)
+		state = coloredText(translate("Click, then pick a target on the map."), "green");
+	else if (status.airborne)
+		state = coloredText(translate("The flight is in the air."), "red");
+	else
+		state = coloredText(sprintf(translate("Preparing the next flight: ready in %(time)s."), {
+			"time": timeToString(status.remaining)
+		}), "red");
+
+	return {
+		"tooltip": translate(command.name) + "\n" +
+			bodyFont(translate(command.description)) + "\n" +
+			sprintf(translate("Flight: %(count)s planes"), { "count": details.count }) + "\n" +
+			sprintf(translate("Cost: %(cost)s"), {
+				"cost": getEntityCostComponentsTooltipString({ "cost": details.cost }).join("  ")
+			}) + "\n" +
+			sprintf(translate("Cooldown: %(seconds)s seconds"), { "seconds": Math.round(details.cooldown / 1000) }) + "\n" +
+			state,
+		"icon": command.icon,
+		"enabled": !!ready,
+		"countdown": ready || status.airborne ? 0 : status.remaining
 	};
 }
 
@@ -247,6 +345,7 @@ function whenGlobalDefined(name, callback)
 whenGlobalDefined("g_UnitActions", table => {
 	installRadioBarrageAction(table);
 	installNavalStrikeAction(table);
+	installAirstrikeAction(table);
 	// unit_actions.js sorts the keys right after creating the table; sort again in case it already did
 	if (typeof g_UnitActionsSortedKeys != "undefined")
 		g_UnitActionsSortedKeys = Object.keys(table).sort((a, b) => table[a].specificness - table[b].specificness);
@@ -265,6 +364,8 @@ function installRadioBarragePanel(panel)
 	{
 		if (unitEntStates.every(isRadioSpotter))
 			return [{ "radioBarrage": true }, { "navalStrike": true }];
+		if (unitEntStates.every(isAirstrip))
+			return [{ "airstrike": "bomb" }, { "airstrike": "guns" }].concat(getItems.call(this, unitEntStates) || []);
 		// Ships with limited ammunition (the Destroyer) get a Resupply button after their gun-switch upgrade
 		const items = getItems.call(this, unitEntStates) || [];
 		if (unitEntStates.some(state => state && state.ammoSupply))
@@ -285,6 +386,25 @@ function installRadioBarragePanel(panel)
 			data.button.onPressRightDisabled = () => {};
 			data.icon.sprite = (info.enabled ? "" : "grayscale:") + "stretched:session/icons/" + info.icon;
 			data.countDisplay.caption = info.caption;
+			setPanelObjectPosition(data.button, data.i + getNumberOfRightPanelButtons(), data.rowLength);
+			return true;
+		}
+
+		if (data.item.airstrike)
+		{
+			const mission = data.item.airstrike;
+			const strike = getAirstrikeInfo(data.unitEntStates, mission);
+			Engine.GetGUIObjectByName("unitUpgradeProgressSlider[" + data.i + "]").hidden = true;
+			data.button.enabled = controlsPlayer(data.player) && strike.enabled;
+			data.button.tooltip = strike.tooltip;
+			data.button.onPress = () => {
+				inputState = INPUT_PRESELECTEDACTION;
+				preSelectedAction = g_AirstrikeCommands[mission].action;
+			};
+			data.button.onPressRight = () => {};
+			data.button.onPressRightDisabled = () => {};
+			data.icon.sprite = (strike.enabled ? "" : "grayscale:") + "stretched:session/icons/" + strike.icon;
+			data.countDisplay.caption = strike.countdown ? timeToString(strike.countdown) : "";
 			setPanelObjectPosition(data.button, data.i + getNumberOfRightPanelButtons(), data.rowLength);
 			return true;
 		}

@@ -19,7 +19,7 @@
     <Phenotype>male</Phenotype>
     <GenericName>MG 42 Schütze</GenericName>
     <SpecificName>MG 42 Schütze</SpecificName>
-    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic Muzzle_auto</Classes>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic AntiAir Muzzle_auto</Classes>
     <Icon>units/wehrmacht/infantry_mg.png</Icon>
     <Requirements disable=""/>
   </Identity>

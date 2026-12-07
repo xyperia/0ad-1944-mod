@@ -20,7 +20,7 @@
     <GenericName>Schnellboot S-100</GenericName>
     <SpecificName>Schnellboot S-100</SpecificName>
     <Tooltip>Fast attack craft. Its 2 cm cannon and torpedo-sized punch make it a raider against ships and the shore; fragile against heavy guns.</Tooltip>
-    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Classes datatype="tokens">Ship Warship Mechanical AntiAir Muzzle_auto MuzzleSoundOnSpawn</Classes>
     <Icon>units/wehrmacht/ship_sboot.png</Icon>
     <Requirements disable=""/>
   </Identity>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_fortress">
+  <Cost>
+    <BuildTime>200</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>150</wood>
+      <stone>300</stone>
+      <metal>150</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="18.5" depth="13.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="16.5" depth="11.0"/>
+  </Obstruction>
+  <Health>
+    <Max>4500</Max>
+  </Health>
+  <Identity>
+    <Civ>nippon</Civ>
+    <GenericName>Command Bunker</GenericName>
+    <SpecificName>Command Bunker</SpecificName>
+    <Classes datatype="tokens">Fortress CivCentre Military Structure AntiAir Muzzle_auto</Classes>
+    <Icon>structures/nippon/fortress.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/nippon/officer_sergeant
+      units/nippon/officer_lieutenant
+      units/nippon/support_radio
+      units/nippon/hero_general
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -tower_garrison
+      -tower_murderholes
+      -attack_soldiers_will
+      -art_of_war
+      -poison_arrows
+      -poison_blades
+      -roman_reforms
+      phase_town_{civ}
+      phase_city_{civ}
+      unlock_shared_los
+      unlock_spies
+      spy_counter
+    </Technologies>
+  </Researcher>
+  <Population>
+    <Bonus>20</Bonus>
+  </Population>
+  <ResourceDropsite>
+    <Types>food wood stone metal</Types>
+    <Sharable>true</Sharable>
+  </ResourceDropsite>
+  <BuildRestrictions>
+    <Territory>own neutral</Territory>
+  </BuildRestrictions>
+  <TerritoryInfluence>
+    <Root>true</Root>
+    <Radius>140</Radius>
+    <Weight>10000</Weight>
+  </TerritoryInfluence>
+  <GarrisonHolder>
+    <BuffHeal>1</BuffHeal>
+  </GarrisonHolder>
+  <AlertRaiser>
+    <List datatype="tokens">Civilian</List>
+    <RaiseAlertRange>120</RaiseAlertRange>
+    <EndOfAlertRange>180</EndOfAlertRange>
+    <SearchRange>100</SearchRange>
+  </AlertRaiser>
+  <BuildingAI replace="">
+    <DefaultArrowCount>3</DefaultArrowCount>
+    <GarrisonArrowMultiplier>1</GarrisonArrowMultiplier>
+    <GarrisonArrowClasses>Soldier</GarrisonArrowClasses>
+  </BuildingAI>
+  <Attack>
+    <Ranged>
+      <AttackName>Bunker Type 92 MG</AttackName>
+      <Damage>
+        <Pierce>70.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>130.0</MaxRange>
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>150</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="3"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+      </Projectile>
+    </Ranged>
+  </Attack>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/jpn_type92_hmg.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+  <VisualActor>
+    <Actor>structures/nippon/fortress.xml</Actor>
+  </VisualActor>
+</Entity>
