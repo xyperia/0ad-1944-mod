@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <EntityLimits>
+    <Limits>
+      <Corporal>10</Corporal>
+      <Sergeant>6</Sergeant>
+      <Lieutenant>3</Lieutenant>
+      <Hero>1</Hero>
+      <IS2>3</IS2>
+      <ISU152>2</ISU152>
+      <Katyusha>4</Katyusha>
+    </Limits>
+  </EntityLimits>
+  <Identity>
+    <Civ>ussr</Civ>
+    <GenericName>Red Army 1944</GenericName>
+    <History>The Soviet Red Army of 1944: Mosin-Nagant riflemen and PPSh-41 submachine gunners, Maxim and DP machine guns, PTRD anti-tank rifles, the T-34 family and the IS-2, SU-76, SU-85, SU-100 and ISU-152 self-propelled guns, ZiS-3 guns, M-30 howitzers and BM-13 Katyusha rocket launchers. The Red Army has no warships, only a river tender, but its headquarters can call a Li-2 transport to drop PPSh-41 shock troopers behind enemy lines.</History>
+    <Icon>emblems/emblem_ussr.png</Icon>
+  </Identity>
+</Entity>

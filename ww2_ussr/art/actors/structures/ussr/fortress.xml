@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>structural/ussr/fortress.pmd</mesh>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+      </props>
+      <textures>
+        <texture file="structural/ussr/command_bunker.png" name="baseTex"/>
+        <texture file="structural/ussr/command_bunker_norm.png" name="normTex"/>
+        <texture file="structural/ussr/command_bunker_spec.png" name="specTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>player_trans_norm_spec.xml</material>
+</actor>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_dock">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>200</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="34.0" depth="23.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="30.0" depth="19.0"/>
+  </Obstruction>
+  <Health>
+    <Max>2500</Max>
+    <SpawnEntityOnDeath>decay|rubble/rubble_kart_dock</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <GenericName>River Flotilla Pier</GenericName>
+    <SpecificName>River Flotilla Pier</SpecificName>
+    <Classes datatype="tokens">Dock Naval Structure</Classes>
+    <Icon>structures/ussr/dock.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens" replace="">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/ussr/ship_tender
+      -units/{civ}/ship_fishing
+      -units/{civ}/ship_merchant
+      -units/{civ}/ship_scout
+      -units/{civ}/ship_arrow
+      -units/{civ}/ship_ram
+      -units/{civ}/ship_fire
+      -units/{civ}/ship_siege
+    </Entities>
+  </Trainer>
+  <Researcher disable=""/>
+
+
+  <VisualActor>
+    <Actor>structures/ussr/dock.xml</Actor>
+    <FoundationActor>structures/fndn_6x4_dock.xml</FoundationActor>
+  </VisualActor>
+</Entity>

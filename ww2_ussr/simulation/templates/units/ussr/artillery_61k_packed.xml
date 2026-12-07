@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>0</food>
+      <wood>70</wood>
+      <stone>0</stone>
+      <metal>140</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>240</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>61-K 37 mm AA Gun (Packed)</GenericName>
+    <SpecificName>61-K 37 mm AA Gun (Packed)</SpecificName>
+    <Classes datatype="tokens">Siege Artillery Mechanical AntiAir</Classes>
+    <Icon>units/ussr/artillery_61k_packed.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>15.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>37 mm 61-K AA gun</AttackName>
+      <Damage>
+        <Pierce>95.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>135.0</MaxRange>
+      
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>160</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.6</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+
+  <Pack>
+    <Entity>units/ussr/artillery_61k</Entity>
+    <Time>4000</Time>
+    <State>packed</State>
+  </Pack>
+  <VisualActor>
+    <Actor>units/ussr/artillery_61k_packed.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/ussr/armour_is2_turret.pmd</mesh>
+      <textures>
+        <texture file="skeletal/ussr/is2.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="mechanical/ussr/armour_is2_turret_idle.psa" name="idle" speed="100"/>
+        <animation event="0.05" file="mechanical/ussr/armour_is2_turret_attack_ranged.psa" name="attack_ranged" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

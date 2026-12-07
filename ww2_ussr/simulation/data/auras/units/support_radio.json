@@ -1,0 +1,11 @@
+{
+	"type": "range",
+	"radius": 30,
+	"affects": ["Infantry"],
+	"modifications": [
+		{ "value": "Vision/Range", "multiply": 1.15 }
+	],
+	"auraName": "Forward Observer",
+	"auraDescription": "Nearby infantry +15% vision range.",
+	"overlayIcon": "art/textures/ui/session/auras/laurel.png"
+}

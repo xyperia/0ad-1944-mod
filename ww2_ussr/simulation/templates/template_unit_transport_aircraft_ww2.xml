@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_aircraft_ww2">
+  <AirstrikePlane disable=""/>
+  <ParadropPlane/>
+  <StatusBars>
+    <BarWidth>12.0</BarWidth>
+    <HeightOffset>16.0</HeightOffset>
+  </StatusBars>
+  <UnitMotionFlying>
+    <MaxSpeed>42.0</MaxSpeed>
+    <TakeoffSpeed>30.0</TakeoffSpeed>
+    <LandingSpeed>30.0</LandingSpeed>
+    <AccelRate>20.0</AccelRate>
+    <SlowingRate>12.0</SlowingRate>
+    <BrakingRate>16.0</BrakingRate>
+    <TurnRate>1.2</TurnRate>
+    <OvershootTime>1.0</OvershootTime>
+    <FlyingHeight>55.0</FlyingHeight>
+    <ClimbRate>12.0</ClimbRate>
+    <DiesInWater>false</DiesInWater>
+    <PassabilityClass>unrestricted</PassabilityClass>
+  </UnitMotionFlying>
+</Entity>

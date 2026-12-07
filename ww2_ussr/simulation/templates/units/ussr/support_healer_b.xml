@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_healer">
+  <Cost>
+    <BuildTime>16</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>75</food>
+      <wood>15</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>90</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Sanitar Medic</GenericName>
+    <SpecificName>Sanitar Medic</SpecificName>
+    <Classes datatype="tokens">Support Healer Human Organic</Classes>
+    <Icon>units/ussr/support_healer_b.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.75</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>85</Range>
+  </Vision>
+
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/ussr/support_healer_b.xml</Actor>
+  </VisualActor>
+</Entity>

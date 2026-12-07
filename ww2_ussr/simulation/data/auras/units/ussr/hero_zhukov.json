@@ -1,0 +1,29 @@
+{
+	"type": "range",
+	"radius": 60,
+	"affects": [
+		"Infantry",
+		"Vehicle"
+	],
+	"modifications": [
+		{
+			"value": "Resistance/Entity/Damage/Pierce",
+			"add": 1
+		},
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.1
+		},
+		{
+			"value": "Attack/Ranged/Damage/Crush",
+			"multiply": 1.1
+		},
+		{
+			"value": "Attack/Ranged/RepeatTime",
+			"multiply": 0.92
+		}
+	],
+	"auraName": "Deep Operations",
+	"auraDescription": "Units in radius +10% attack damage, 8% faster firing and +1 pierce resistance.",
+	"overlayIcon": "art/textures/ui/session/auras/laurel.png"
+}

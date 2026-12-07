@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_transport_aircraft_ww2">
+  <Cost>
+    <BuildTime>1</BuildTime>
+    <Population>0</Population>
+    <Resources>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1100</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Li-2 Transport</GenericName>
+    <SpecificName>Li-2 Transport</SpecificName>
+    <Tooltip>Soviet-built DC-3 transport. Called from the headquarters, it flies in from the edge of the map, drops shock troopers over the target and leaves. Anti-aircraft fire can bring it down.</Tooltip>
+    <Classes datatype="tokens">Aircraft</Classes>
+    <Icon>units/ussr/aircraft_li2.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>5.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>5.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack disable=""/>
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/ussr/aircraft_li2.xml</Actor>
+  </VisualActor>
+</Entity>

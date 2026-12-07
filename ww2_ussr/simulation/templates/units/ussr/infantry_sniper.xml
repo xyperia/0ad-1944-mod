@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_sniper">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>80</food>
+      <wood>10</wood>
+      <stone>0</stone>
+      <metal>75</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>80</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Snaiper</GenericName>
+    <SpecificName>Snaiper</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic Muzzle_rifle</Classes>
+    <Icon>units/ussr/infantry_sniper.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.5</WalkSpeed>
+    <RunMultiplier>1.8</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>0.5</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>0.5</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>165</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Mosin-Nagant PU sniper rifle</AttackName>
+      <Damage>
+        <Pierce>150.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>160.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>4000</RepeatTime>
+      <Projectile>
+        <Speed>500.0</Speed>
+        <Spread>0.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/rus_mosin_scoped.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/ussr/infantry_sniper.xml</Actor>
+  </VisualActor>
+</Entity>

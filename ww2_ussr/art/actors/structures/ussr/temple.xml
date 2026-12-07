@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>structural/ussr/temple.pmd</mesh>
+      <textures>
+        <texture file="structural/ussr/field_hospital.png" name="baseTex"/>
+        <texture file="structural/ussr/field_hospital_norm.png" name="normTex"/>
+        <texture file="structural/ussr/field_hospital_spec.png" name="specTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>player_trans_norm_spec.xml</material>
+</actor>

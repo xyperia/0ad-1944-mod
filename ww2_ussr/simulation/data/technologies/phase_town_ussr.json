@@ -1,0 +1,33 @@
+{
+	"genericName": "Regiment Phase",
+	"specificName": {
+		"ussr": "Polk"
+	},
+	"description": "The Rota (company) grows into a Polk (regiment), with barracks, supply depots, artillery yards and field hospitals of its own.",
+	"cost": {
+		"food": 300,
+		"wood": 300
+	},
+	"requirements": {
+		"entity": {
+			"class": "Village",
+			"number": 4
+		}
+	},
+	"requirementsTooltip": "Requires 4 Village Structures.",
+	"supersedes": "phase_village",
+	"replaces": [
+		"phase_town"
+	],
+	"icon": "town_phase.png",
+	"researchTime": 25,
+	"tooltip": "Advance to Polk Phase, unlocking the Kazarma Barracks, Railhead Depot, Artillery Yard, Field Hospital and DOT Bunker.",
+	"modifications": [
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.15,
+			"affects": "Structure"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_phase.xml"
+}

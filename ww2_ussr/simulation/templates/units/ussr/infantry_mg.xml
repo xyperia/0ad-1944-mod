@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_mg">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>85</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>110</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Maxim M1910 Team</GenericName>
+    <SpecificName>Maxim M1910 Team</SpecificName>
+    <Tooltip>Water-cooled machine gun on a Sokolov wheeled mount. Slow to set up, deadly against infantry, and able to shoot at aircraft.</Tooltip>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic AntiAir Muzzle_auto</Classes>
+    <Icon>units/ussr/infantry_mg.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.75</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>90</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>7.62 mm Maxim M1910</AttackName>
+      <Damage>
+        <Pierce>58.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>120.0</MaxRange>
+      
+      <PrepareTime>1200</PrepareTime>
+      <RepeatTime>170</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>3.2</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/rus_maxim.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/ussr/infantry_mg.xml</Actor>
+  </VisualActor>
+</Entity>

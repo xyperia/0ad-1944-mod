@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>34</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>0</food>
+      <wood>90</wood>
+      <stone>0</stone>
+      <metal>285</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>480</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/ussr/wreck_su85</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>SU-85</GenericName>
+    <SpecificName>SU-85</SpecificName>
+    <Tooltip>Tank destroyer on the T-34 hull. Low silhouette and a long 85 mm gun, but a fixed mount.</Tooltip>
+    <Classes datatype="tokens">Vehicle Tank AntiTank Armour Mechanical Muzzle_cannon_75mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/ussr/armour_su85.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>9.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>58.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>48.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>105</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>85 mm D-5S gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>300</Crush>
+      </Damage>
+      <MaxRange>155.0</MaxRange>
+      
+      <PrepareTime>550</PrepareTime>
+      <RepeatTime>5200</RepeatTime>
+      <Projectile>
+        <Speed>280.0</Speed>
+        <Spread>1.3</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_75mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.9</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>4.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>50</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/russian/tank/tank_select.xml</select>
+      <order_walk>voice/russian/tank/tank_move.xml</order_walk>
+      <order_attack>voice/russian/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/russian/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/rus_85mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>13.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/ussr/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/ussr/armour_su85.xml</Actor>
+  </VisualActor>
+</Entity>

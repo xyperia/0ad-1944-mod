@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/ussr/armour_t3476.pmd</mesh>
+      <textures>
+        <texture file="skeletal/ussr/t3476.png" name="baseTex"/>
+      </textures>
+      <props>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="mechanical/ussr/armour_t3476_idle.psa" name="idle" speed="100"/>
+        <animation file="mechanical/ussr/armour_t3476_walk.psa" name="walk" speed="15"/>
+        <animation file="mechanical/ussr/armour_t3476_run.psa" name="run" speed="15"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

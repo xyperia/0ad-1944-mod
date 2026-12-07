@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>75</wood>
+      <stone>0</stone>
+      <metal>175</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>260</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>ZiS-3 76 mm Divisional Gun (Packed)</GenericName>
+    <SpecificName>ZiS-3 76 mm Divisional Gun (Packed)</SpecificName>
+    <Classes datatype="tokens">Siege AntiTank Artillery Mechanical</Classes>
+    <Icon>units/ussr/artillery_zis3_packed.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>15.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>76.2 mm ZiS-3 gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>400.0</Crush>
+      </Damage>
+      <MaxRange>155.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>5600</RepeatTime>
+      <Projectile>
+        <Speed>320.0</Speed>
+        <Spread>1.2</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+
+  <Pack>
+    <Entity>units/ussr/artillery_zis3</Entity>
+    <Time>4000</Time>
+    <State>packed</State>
+  </Pack>
+  <VisualActor>
+    <Actor>units/ussr/artillery_zis3_packed.xml</Actor>
+  </VisualActor>
+</Entity>

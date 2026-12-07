@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<particles>
+    <texture>art/textures/particles/he_fireball.png</texture>
+    <blend mode="add"/>
+    <constant name="emissionrate" value="160.0"/>
+    <uniform name="lifetime" min="0.35" max="0.95"/>
+    <uniform name="position.x" min="-0.8" max="0.8"/>
+    <uniform name="position.z" min="-0.8" max="0.8"/>
+    <constant name="position.y" value="0.5"/>
+    <uniform name="angle" min="-3.14" max="3.14"/>
+    <uniform name="velocity.y" min="3.5" max="7.5"/>
+    <uniform name="size" min="2.6" max="5.2"/>
+    <constant name="color.r" value="1.0"/>
+    <constant name="color.g" value="0.55"/>
+    <constant name="color.b" value="0.14"/>
+</particles>

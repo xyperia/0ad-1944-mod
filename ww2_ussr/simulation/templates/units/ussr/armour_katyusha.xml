@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_siege">
+  <Cost>
+    <BuildTime>46</BuildTime>
+    <Population>4</Population>
+    <Resources>
+      <food>0</food>
+      <wood>120</wood>
+      <stone>0</stone>
+      <metal>330</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>320</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/ussr/wreck_katyusha</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>BM-13N Katyusha</GenericName>
+    <SpecificName>BM-13N Katyusha</SpecificName>
+    <Tooltip>Truck-mounted rocket launcher. Fires a salvo of sixteen 132 mm M-13 rockets that blankets a wide area, then needs half a minute to reload. Inaccurate, with a minimum range, and fragile.</Tooltip>
+    <Classes datatype="tokens">Vehicle Siege Artillery Mechanical Muzzle_bazooka MuzzleSoundOnSpawn</Classes>
+    <Icon>units/ussr/armour_katyusha.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>9.5</WalkSpeed>
+    <RunMultiplier>1.32</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>28.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>22.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>132 mm M-13 rockets</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>105.0</Crush>
+      </Damage>
+      <MaxRange>285.0</MaxRange>
+      <MinRange>70.0</MinRange>
+      <PrepareTime>2500</PrepareTime>
+      <RepeatTime>230</RepeatTime>
+      <Projectile>
+        <Speed>85.0</Speed>
+        <Spread>22.0</Spread>
+        <Gravity>30</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bazooka_rocket.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_large.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>8.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>85.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+  <BurstFire>
+    <Shots>16</Shots>
+    <ReloadTime>28000</ReloadTime>
+  </BurstFire>
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/russian/tank/tank_select.xml</select>
+      <order_walk>voice/russian/tank/tank_move.xml</order_walk>
+      <order_attack>voice/russian/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/russian/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/rus_katyusha.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_large.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>6.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>20.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <TrainingRestrictions>
+    <Category>Katyusha</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/ussr/armour_katyusha.xml</Actor>
+  </VisualActor>
+</Entity>

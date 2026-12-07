@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_civilian">
+  <Cost>
+    <BuildTime>10</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>50</food>
+      <wood>15</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>80</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Sapyor Engineer</GenericName>
+    <SpecificName>Sapyor Engineer</SpecificName>
+    <Classes datatype="tokens">Worker Citizen Human Organic</Classes>
+    <Icon>units/ussr/combat_engineer.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.5</WalkSpeed>
+    <RunMultiplier>1.73</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>80</Range>
+  </Vision>
+  <Attack>
+    <Melee>
+      <AttackName>Entrenching Shovel</AttackName>
+      <Damage>
+        <Hack>6.0</Hack>
+        <Pierce>0.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>4.0</MaxRange>
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>1000</RepeatTime>
+    </Melee>
+  </Attack>
+
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder>
+    <Entities datatype="tokens">
+      -structures/{civ}/corral
+      -structures/{civ}/stable
+      -structures/{civ}/wonder
+      -structures/{civ}/outpost
+    </Entities>
+  </Builder>
+
+
+  <VisualActor>
+    <Actor>units/ussr/combat_engineer.xml</Actor>
+  </VisualActor>
+</Entity>

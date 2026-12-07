@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_wallset">
+  <Identity>
+    <Civ>ussr</Civ>
+    <GenericName>Sandbag Defense Line</GenericName>
+    <Tooltip>Field fortifications with sandbag revetments and medium machine gun towers.</Tooltip>
+    <VisibleClasses datatype="tokens">Wall Palisade</VisibleClasses>
+    <Icon>structures/palisade_wall.png</Icon>
+  </Identity>
+  <WallSet>
+    <Templates>
+      <Tower>structures/ussr/wall_tower</Tower>
+      <Gate>structures/palisades_gate</Gate>
+      <Fort>structures/palisades_fort</Fort>
+      <WallLong>structures/ussr/wall_long</WallLong>
+      <WallMedium>structures/ussr/wall_medium</WallMedium>
+      <WallShort>structures/ussr/wall_short</WallShort>
+      <WallCurves>structures/palisades_curve</WallCurves>
+      <WallEnd>structures/palisades_end</WallEnd>
+    </Templates>
+  </WallSet>
+</Entity>

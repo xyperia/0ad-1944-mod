@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_house">
+  <Cost>
+    <BuildTime>40</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>75</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="12.5" depth="15.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="10.5" depth="13.5"/>
+  </Obstruction>
+  <Health>
+    <Max>500</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <GenericName>Zemlyanka Dugout</GenericName>
+    <SpecificName>Zemlyanka Dugout</SpecificName>
+    <Classes datatype="tokens">House Civic Structure</Classes>
+    <Icon>structures/ussr/house.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      -units/{civ}/support_civilian_house
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -health_civilians_01
+      -pop_house_01
+      -pop_house_02
+      -unlock_civilians_house_generic
+      -unlock_civilians_house_kush
+    </Technologies>
+  </Researcher>
+  <Population>
+    <Bonus>10</Bonus>
+  </Population>
+
+
+  <VisualActor>
+    <Actor>structures/ussr/house.xml</Actor>
+  </VisualActor>
+</Entity>

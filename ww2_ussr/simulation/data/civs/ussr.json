@@ -1,0 +1,89 @@
+{
+    "Code": "ussr",
+    "Culture": "ww2",
+    "Music": [
+        {
+            "File": "Farewell_of_Slavianka_band.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "Farewell_of_Slavianka_clear.ogg",
+            "Type": "battle"
+        }
+    ],
+    "CivBonuses": [
+        {
+            "Name": "Deep Operations",
+            "History": "By 1944 the Red Army fielded the most numerous armoured force in the world: T-34s in their thousands, backed by massed artillery and rocket batteries, and led by Marshal Georgy Zhukov.",
+            "Description": "Tanks, self-propelled guns and artillery are cheap and plentiful; Marshal Zhukov strengthens the whole line."
+        },
+        {
+            "Name": "Katyusha Rockets",
+            "History": "The BM-13 'Katyusha' fired sixteen 132 mm rockets in seconds, and a battery could blanket a grid square with high explosive.",
+            "Description": "The Artillery Yard builds the BM-13N Katyusha, a rocket salvo that wrecks infantry formations from far away."
+        },
+        {
+            "Name": "Shock Troopers",
+            "History": "Assault engineer units in steel cuirasses and airborne detachments of the Red Army were dropped behind enemy lines from Li-2 transports.",
+            "Description": "In the Diviziya phase the Headquarters can call a Li-2 that flies across the map and drops five PPSh-41 shock troopers on any land you have explored. Anti-aircraft guns can shoot the Li-2 down."
+        },
+        {
+            "Name": "Guards Rank and File",
+            "History": "Units that distinguished themselves were reorganised as Guards formations with extra pay and the best officers.",
+            "Description": "Promote veteran soldiers to Mladshiy Serzhant, Serzhant and Leytenant for tactical auras."
+        }
+    ],
+    "WallSets": [
+        "structures/ussr/wallset_sandbag",
+        "structures/wallset_palisade"
+    ],
+    "StartEntities": [
+        {
+            "Template": "structures/ussr/civil_centre"
+        },
+        {
+            "Template": "units/ussr/combat_engineer",
+            "Count": 4
+        },
+        {
+            "Template": "units/ussr/infantry_rifleman_b",
+            "Count": 4
+        }
+    ],
+    "AINames": [
+        "Georgy Zhukov",
+        "Konstantin Rokossovsky",
+        "Ivan Konev",
+        "Vasily Chuikov",
+        "Nikolai Vatutin",
+        "Rodion Malinovsky",
+        "Fyodor Tolbukhin",
+        "Kirill Meretskov",
+        "Leonid Govorov",
+        "Ivan Bagramyan"
+    ],
+    "SkirmishReplacements": {
+        "skirmish/units/default_cavalry": "units/ussr/armour_t70",
+        "skirmish/units/default_infantry_melee_b": "units/ussr/infantry_smg",
+        "skirmish/units/default_infantry_ranged_b": "units/ussr/infantry_rifleman_b",
+        "skirmish/units/default_support_civilian": "units/ussr/combat_engineer",
+        "skirmish/units/default_support_female_citizen": "units/ussr/combat_engineer",
+        "skirmish/units/default_siege_ram": "units/ussr/armour_t3476",
+        "skirmish/structures/default_house_10": "structures/{civ}/house",
+        "skirmish/structures/default_house_5": "structures/{civ}/house",
+        "skirmish/structures/default_outpost": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_sentry_tower": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+        "skirmish/structures/default_barracks": "structures/{civ}/barracks",
+        "skirmish/structures/default_arsenal": "structures/{civ}/arsenal",
+        "skirmish/structures/default_civil_centre": "structures/{civ}/civil_centre",
+        "skirmish/structures/default_farmstead": "structures/{civ}/farmstead",
+        "skirmish/structures/default_field": "structures/{civ}/field",
+        "skirmish/structures/default_forge": "structures/{civ}/forge",
+        "skirmish/structures/default_fortress": "structures/{civ}/fortress",
+        "skirmish/structures/default_market": "structures/{civ}/market",
+        "skirmish/structures/default_storehouse": "structures/{civ}/storehouse",
+        "skirmish/structures/default_temple": "structures/{civ}/temple"
+    },
+    "SelectableInGameSetup": true
+}

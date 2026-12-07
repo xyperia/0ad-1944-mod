@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_bazooka">
+  <Cost>
+    <BuildTime>20</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>65</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>80</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <Lang>russian</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>PTRD-41 Anti-Tank Rifle Team</GenericName>
+    <SpecificName>PTRD-41 Anti-Tank Rifle Team</SpecificName>
+    <Tooltip>Two-man team with the single-shot 14.5 mm PTRD-41: it punches through light armour and the flanks of medium tanks at long range, but is slow to reload.</Tooltip>
+    <Classes datatype="tokens">Infantry Ranged AntiTank Human Organic Muzzle_rifle</Classes>
+    <Icon>units/ussr/infantry_at_rifle.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.0</WalkSpeed>
+    <RunMultiplier>1.71</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>95</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>14.5 mm PTRD-41 anti-tank rifle</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>215.0</Crush>
+      </Damage>
+      <MaxRange>95.0</MaxRange>
+      
+      <PrepareTime>700</PrepareTime>
+      <RepeatTime>4200</RepeatTime>
+      <Projectile>
+        <Speed>450.0</Speed>
+        <Spread>1.6</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>1.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>60.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/rus_ptrd.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/ussr/infantry_at_rifle.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,33 @@
+{
+	"genericName": "Division Phase",
+	"specificName": {
+		"ussr": "Diviziya"
+	},
+	"description": "The Polk becomes a Diviziya (division) with tank yards, a command bunker and the headquarters' Li-2 shock trooper paradrop.",
+	"cost": {
+		"wood": 500,
+		"metal": 500
+	},
+	"requirements": {
+		"entity": {
+			"class": "Town",
+			"number": 2
+		}
+	},
+	"requirementsTooltip": "Requires 2 Town Structures.",
+	"supersedes": "phase_town_ussr",
+	"replaces": [
+		"phase_city"
+	],
+	"icon": "city_phase.png",
+	"researchTime": 45,
+	"tooltip": "Advance to Diviziya Phase, unlocking the Tank Yard, Command Bunker, River Flotilla Pier and the Shock Trooper Paradrop.",
+	"modifications": [
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.15,
+			"affects": "Structure"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_phase.xml"
+}

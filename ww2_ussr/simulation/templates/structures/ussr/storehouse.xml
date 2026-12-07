@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_storehouse">
+  <Cost>
+    <BuildTime>60</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>100</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="10.0" depth="15.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="8.0" depth="13.0"/>
+  </Obstruction>
+  <Health>
+    <Max>1000</Max>
+  </Health>
+  <Identity>
+    <Civ>ussr</Civ>
+    <GenericName>Supply Depot</GenericName>
+    <SpecificName>Supply Depot</SpecificName>
+    <Classes datatype="tokens">Storehouse Economic Structure</Classes>
+    <Icon>structures/ussr/storehouse.png</Icon>
+  </Identity>
+
+
+
+  <VisualActor>
+    <Actor>structures/ussr/storehouse.xml</Actor>
+  </VisualActor>
+</Entity>
