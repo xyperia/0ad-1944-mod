@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>0</food>
+      <wood>120</wood>
+      <stone>0</stone>
+      <metal>160</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>600</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Schnellboot S-100</GenericName>
+    <SpecificName>Schnellboot S-100</SpecificName>
+    <Tooltip>Fast attack craft. Its 2 cm cannon and torpedo-sized punch make it a raider against ships and the shore; fragile against heavy guns.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/ship_sboot.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>24.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>30.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>30.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>2 cm Flak 38 / torpedo salvo</AttackName>
+      <Damage>
+        <Pierce>60.0</Pierce>
+        <Crush>90.0</Crush>
+      </Damage>
+      <MaxRange>120.0</MaxRange>
+      
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>250</RepeatTime>
+      <Projectile>
+        <Speed>300.0</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+
+
+  <Footprint replace="">
+    <Square width="5.5" depth="27.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>2</Max>
+  </GarrisonHolder>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_20mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/ship_sboot.xml</Actor>
+  </VisualActor>
+</Entity>

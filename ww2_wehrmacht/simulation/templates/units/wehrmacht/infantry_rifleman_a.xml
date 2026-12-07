@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_rifleman">
+  <Cost>
+    <BuildTime>15</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>80</food>
+      <wood>20</wood>
+      <stone>0</stone>
+      <metal>25</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>120</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Erfahrener Grenadier</GenericName>
+    <SpecificName>Erfahrener Grenadier</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged CitizenSoldier Human Organic Muzzle_rifle</Classes>
+    <Icon>units/wehrmacht/infantry_rifleman_a.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.75</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.5</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>95</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Karabiner 98k</AttackName>
+      <Damage>
+        <Pierce>93.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>110.0</MaxRange>
+      
+      <PrepareTime>450</PrepareTime>
+      <RepeatTime>1550</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>1.2</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_k98k.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion>
+    <Entity>units/wehrmacht/infantry_rifleman_e</Entity>
+    <RequiredXp>250</RequiredXp>
+  </Promotion>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/infantry_rifleman_a.xml</Actor>
+  </VisualActor>
+</Entity>

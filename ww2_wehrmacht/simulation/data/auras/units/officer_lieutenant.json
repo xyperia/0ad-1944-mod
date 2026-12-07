@@ -1,0 +1,12 @@
+{
+	"type": "range",
+	"radius": 40,
+	"affects": ["Infantry"],
+	"modifications": [
+		{ "value": "Resistance/Entity/Damage/Pierce", "add": 1.0 },
+		{ "value": "Vision/Range", "multiply": 1.15 }
+	],
+	"auraName": "Tactical Direction",
+	"auraDescription": "Nearby infantry +1 Pierce resistance and +15% vision range.",
+	"overlayIcon": "art/textures/ui/session/auras/health_bonus.png"
+}

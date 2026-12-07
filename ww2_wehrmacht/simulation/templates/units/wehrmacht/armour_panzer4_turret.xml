@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit">
+  <Attack disable=""/>
+  <Cost disable=""/>
+  <Decay disable=""/>
+  <Footprint disable=""/>
+  <Garrisonable disable=""/>
+  <Guard disable=""/>
+  <Health disable=""/>
+  <Identity disable=""/>
+  <Loot disable=""/>
+  <Looter disable=""/>
+  <Minimap disable=""/>
+  <Obstruction disable=""/>
+  <OverlayRenderer disable=""/>
+  <Ownership/>
+  <Position>
+    <Anchor>upright</Anchor>
+    <TurnRate>2.4</TurnRate>
+  </Position>
+  <RangeOverlayManager disable=""/>
+  <Resistance disable=""/>
+  <Selectable disable=""/>
+  <Sound disable=""/>
+  <StatusBars disable=""/>
+  <StatusEffectsReceiver disable=""/>
+  <TreasureCollector disable=""/>
+  <UnitAI disable=""/>
+  <UnitMotion disable=""/>
+  <Vision disable=""/>
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_panzer4_turret.xml</Actor>
+  </VisualActor>
+</Entity>

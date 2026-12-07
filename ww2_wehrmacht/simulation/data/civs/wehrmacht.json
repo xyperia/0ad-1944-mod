@@ -1,0 +1,94 @@
+{
+    "Code": "wehrmacht",
+    "Culture": "ww2",
+    "Music": [
+        {
+            "File": "Alte_Kameraden.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "Yorckscher_Marsch.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "Koeniggraetzer_Marsch.ogg",
+            "Type": "battle"
+        },
+        {
+            "File": "Hohenfriedberger_Marsch.ogg",
+            "Type": "battle"
+        }
+    ],
+    "CivBonuses": [
+        {
+            "Name": "Blitzkrieg",
+            "History": "Fast, concentrated armoured thrusts coordinated by radio broke through enemy lines in 1939-1941 and remained the German way of war.",
+            "Description": "Panzers and motorized units are fast and hit hard; Generalfeldmarschall Rommel leads them into battle."
+        },
+        {
+            "Name": "MG 42 Doctrine",
+            "History": "The German infantry squad was built around its machine gun: the MG 42 fired some 1,200 rounds a minute and gave the Wehrmacht the firepower of the whole section.",
+            "Description": "Machine gunners fire faster than any other faction's, and Grenadiers carry bolt-action Kar 98k rifles with long reach."
+        },
+        {
+            "Name": "Auftragstaktik",
+            "History": "Mission-type tactics left German NCOs and junior officers free to act on their commander's intent without waiting for orders.",
+            "Description": "Promote veteran soldiers to Unteroffizier, Feldwebel and Leutnant for tactical auras."
+        }
+    ],
+    "WallSets": [
+        "structures/wehrmacht/wallset_sandbag",
+        "structures/wallset_palisade"
+    ],
+    "StartEntities": [
+        {
+            "Template": "structures/wehrmacht/civil_centre"
+        },
+        {
+            "Template": "units/wehrmacht/combat_engineer",
+            "Count": 4
+        },
+        {
+            "Template": "units/wehrmacht/infantry_rifleman_b",
+            "Count": 4
+        }
+    ],
+    "AINames": [
+        "Erwin Rommel",
+        "Heinz Guderian",
+        "Gerd von Rundstedt",
+        "Walter Model",
+        "Erich von Manstein",
+        "Albert Kesselring",
+        "G\u00fcnther von Kluge",
+        "Hermann Hoth",
+        "Hermann Balck",
+        "Hasso von Manteuffel"
+    ],
+    "SkirmishReplacements": {
+        "skirmish/units/default_cavalry": "units/wehrmacht/armour_panzer3",
+        "skirmish/units/default_infantry_melee_b": "units/wehrmacht/infantry_smg",
+        "skirmish/units/default_infantry_ranged_b": "units/wehrmacht/infantry_rifleman_b",
+        "skirmish/units/default_support_civilian": "units/wehrmacht/combat_engineer",
+        "skirmish/units/default_support_female_citizen": "units/wehrmacht/combat_engineer",
+        "skirmish/units/default_siege_ram": "units/wehrmacht/armour_panzer4",
+        "skirmish/units/default_ship_scout": "units/wehrmacht/ship_mfp",
+        "skirmish/units/default_ship_arrow": "units/wehrmacht/ship_mal",
+        "skirmish/structures/default_house_10": "structures/{civ}/house",
+        "skirmish/structures/default_house_5": "structures/{civ}/house",
+        "skirmish/structures/default_outpost": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_sentry_tower": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+        "skirmish/structures/default_barracks": "structures/{civ}/barracks",
+        "skirmish/structures/default_arsenal": "structures/{civ}/arsenal",
+        "skirmish/structures/default_civil_centre": "structures/{civ}/civil_centre",
+        "skirmish/structures/default_farmstead": "structures/{civ}/farmstead",
+        "skirmish/structures/default_field": "structures/{civ}/field",
+        "skirmish/structures/default_forge": "structures/{civ}/forge",
+        "skirmish/structures/default_fortress": "structures/{civ}/fortress",
+        "skirmish/structures/default_market": "structures/{civ}/market",
+        "skirmish/structures/default_storehouse": "structures/{civ}/storehouse",
+        "skirmish/structures/default_temple": "structures/{civ}/temple"
+    },
+    "SelectableInGameSetup": true
+}

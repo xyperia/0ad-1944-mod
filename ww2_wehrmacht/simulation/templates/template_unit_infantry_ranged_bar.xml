@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Automatic Rifle</AttackName>
+      <Damage>
+        <Pierce>70.0</Pierce>
+      </Damage>
+      <MaxRange>90</MaxRange>
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>600</RepeatTime>
+      <Projectile>
+        <Speed>400</Speed>
+        <Spread>2.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+      </Projectile>
+    </Ranged>
+  </Attack>
+</Entity>

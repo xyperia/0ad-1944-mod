@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<particles>
+    <texture>art/textures/particles/tank_smoke.png</texture>
+    <blend mode="over"/>
+    <constant name="emissionrate" value="14.0"/>
+    <uniform name="lifetime" min="0.3" max="0.65"/>
+    <uniform name="position.x" min="-0.05" max="0.05"/>
+    <uniform name="position.z" min="-0.05" max="0.05"/>
+    <constant name="position.y" value="0.0"/>
+    <uniform name="angle" min="-3.14" max="3.14"/>
+    <uniform name="velocity.y" min="0.2" max="0.6"/>
+    <uniform name="size" min="0.3" max="0.6"/>
+    <constant name="color.r" value="0.75"/>
+    <constant name="color.g" value="0.75"/>
+    <constant name="color.b" value="0.75"/>
+</particles>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_arsenal">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>250</wood>
+      <stone>150</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="21.5" depth="16.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="19.5" depth="14.5"/>
+  </Obstruction>
+  <Health>
+    <Max>3000</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>Tank Depot</GenericName>
+    <SpecificName>Tank Depot</SpecificName>
+    <Classes datatype="tokens">Arsenal Military Structure</Classes>
+    <Icon>structures/usa/arsenal.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/usa/infantry_tank_crew
+      units/usa/armour_sherman
+      units/usa/armour_stuart
+      units/usa/armour_m24
+      units/usa/armour_m10
+      units/usa/armour_m36
+      units/usa/armour_greyhound
+      units/usa/armour_halftrack
+      units/usa/armour_priest
+      -units/{civ}/champion_infantry_crossbowman
+      -units/{civ}/siege_scorpio_packed
+      -units/{civ}/siege_polybolos_packed
+      -units/{civ}/siege_oxybeles_packed
+      -units/{civ}/siege_onager_packed
+      -units/{civ}/siege_lithobolos_packed
+      -units/{civ}/siege_ballista_packed
+      -units/{civ}/siege_ram
+      -units/{civ}/siege_tower
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -siege_attack
+      -siege_cost_time
+      -siege_health
+      -siege_pack_unpack
+      -siege_bolt_accuracy
+    </Technologies>
+  </Researcher>
+
+
+  <VisualActor>
+    <Actor>structures/usa/arsenal.xml</Actor>
+  </VisualActor>
+</Entity>

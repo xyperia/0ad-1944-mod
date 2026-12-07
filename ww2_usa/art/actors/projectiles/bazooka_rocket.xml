@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Rocket">
+      <mesh>projectiles/bazooka_rocket.pmd</mesh>
+      <textures>
+        <texture file="props/ww2/rocket.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/rocket_smoke.xml" attachpoint="smoke"/>
+      </props>
+    </variant>
+  </group>
+  <material>default.xml</material>
+</actor>

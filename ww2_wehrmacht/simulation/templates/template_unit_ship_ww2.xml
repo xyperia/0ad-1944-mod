@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship">
+  <GarrisonHolder>
+    <List datatype="tokens">Infantry Support</List>
+    <EjectClassesOnDestroy datatype="tokens">Infantry Support</EjectClassesOnDestroy>
+  </GarrisonHolder>
+  <Identity>
+    <Requirements disable=""/>
+    <Classes datatype="tokens">Mechanical</Classes>
+    <VisibleClasses datatype="tokens">Warship</VisibleClasses>
+  </Identity>
+  <Loot>
+    <xp>50</xp>
+  </Loot>
+  <Selectable>
+    <Overlay>
+      <Texture>
+        <MainTexture>128x512/cartouche.png</MainTexture>
+        <MainTextureMask>128x512/cartouche_mask.png</MainTextureMask>
+      </Texture>
+    </Overlay>
+  </Selectable>
+  <StatusBars>
+    <BarWidth>8.0</BarWidth>
+    <HeightOffset>9.0</HeightOffset>
+  </StatusBars>
+  <UnitMotion>
+    <Acceleration op="mul">4.0</Acceleration>
+  </UnitMotion>
+</Entity>

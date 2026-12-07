@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_officer">
+  <Cost>
+    <BuildTime>25</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>100</food>
+      <wood>15</wood>
+      <stone>0</stone>
+      <metal>80</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>80</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Funker</GenericName>
+    <SpecificName>Funker</SpecificName>
+    <Tooltip>Forward observer with a Torn.Fu radio. Call Fire Support (button in the upgrade panel) on any spot in its line of sight: after 10 seconds, a Nebelwerfer rocket salvo rains on a wide area for 5 seconds. Costs 150 metal and has a 60 second cooldown. The Funker must survive until the barrage ends. With a Torpedoboot T196 deployed, it can also call a Naval Shell Salvo (300 metal, 5 minute reload per T196).</Tooltip>
+    <Classes datatype="tokens">Infantry Spotter Human Organic</Classes>
+    <Icon>units/wehrmacht/support_radio.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.75</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>150</Range>
+  </Vision>
+  <Attack disable=""/>
+  <RadioBarrage>
+    <Cost>
+      <metal>150</metal>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+    </Cost>
+    <Cooldown>60000</Cooldown>
+    <Delay>10000</Delay>
+    <Duration>5000</Duration>
+    <Interval>150</Interval>
+    <Radius>24.0</Radius>
+    <BlastRadius>5.0</BlastRadius>
+    <Crush>120.0</Crush>
+    <StrikeShip>units/wehrmacht/ship_t196</StrikeShip>
+  </RadioBarrage>
+
+
+
+
+
+  <Auras datatype="tokens">
+    units/support_radio
+  </Auras>
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <TrainingRestrictions>
+    <Category>Radio</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/wehrmacht/support_radio.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/wehrmacht/ship_mfp.pmd</mesh>
+      <textures>
+        <texture file="skeletal/wehrmacht/ship_mfp.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+      </props>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

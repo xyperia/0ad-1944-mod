@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/usa/infantry_rifle.pmd</mesh>
+      <textures>
+        <texture file="skeletal/usa/infantry_rifle.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="biped/usa/garand_idle_1.psa" name="idle" speed="80"/>
+        <animation file="biped/usa/garand_idle_2.psa" name="idle" speed="80"/>
+        <animation file="biped/usa/garand_idle_3.psa" name="idle" speed="80"/>
+        <animation file="biped/usa/garand_walk.psa" name="walk" speed="37"/>
+        <animation file="biped/usa/garand_run.psa" name="run" speed="24"/>
+        <animation event="0.2" file="biped/usa/attack_ranged_garand.psa" name="attack_ranged" speed="100"/>
+        <animation file="biped/usa/garand_death_1.psa" name="death" speed="100"/>
+        <animation file="biped/usa/garand_death_2.psa" name="death" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

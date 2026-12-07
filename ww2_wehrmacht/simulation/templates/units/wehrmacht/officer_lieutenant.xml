@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_officer">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>130</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>140</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Leutnant</GenericName>
+    <SpecificName>Leutnant</SpecificName>
+    <Classes datatype="tokens">Infantry Officer Lieutenant Human Organic Muzzle_rifle</Classes>
+    <Icon>units/wehrmacht/officer_lieutenant.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.81</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>3.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>2.5</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Walther P38</AttackName>
+      <Damage>
+        <Pierce>35.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>40.0</MaxRange>
+      
+      <PrepareTime>350</PrepareTime>
+      <RepeatTime>900</RepeatTime>
+      <Projectile>
+        <Speed>250.0</Speed>
+        <Spread>1.8</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_walther.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+  <Auras datatype="tokens">
+    units/officer_lieutenant
+  </Auras>
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <TrainingRestrictions>
+    <Category>Lieutenant</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/wehrmacht/officer_lieutenant.xml</Actor>
+  </VisualActor>
+</Entity>

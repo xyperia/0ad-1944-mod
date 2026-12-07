@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>28</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>170</wood>
+      <stone>0</stone>
+      <metal>130</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>850</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Marinefährprahm Type B</GenericName>
+    <SpecificName>Marinefährprahm Type B</SpecificName>
+    <Tooltip>MFP landing barge. Carries up to 20 infantry across water and covers the landing with its 3.7 cm and 2 cm flak guns.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Transport Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/ship_mfp.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>14.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>40.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>40.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>2 cm Flak 38</AttackName>
+      <Damage>
+        <Pierce>85.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>115.0</MaxRange>
+      
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>200</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+  <Footprint replace="">
+    <Square width="6.5" depth="40.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>20</Max>
+  </GarrisonHolder>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_20mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/ship_mfp.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Flamethrower</AttackName>
+      <Damage>
+        <Pierce>10.0</Pierce>
+        <Crush>30.0</Crush>
+      </Damage>
+      <MaxRange>25</MaxRange>
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>500</RepeatTime>
+      <Projectile>
+        <Speed>60</Speed>
+        <Spread>2.0</Spread>
+        <Gravity>5</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="1.5"/>
+        <ActorName>projectiles/flame_stream.xml</ActorName>
+        <ImpactActorName>props/special/flame_burst.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.5</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>3.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>20.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+</Entity>

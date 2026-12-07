@@ -1,0 +1,8 @@
+{
+  "name": "ww2_wehrmacht",
+  "version": "0.1.0",
+  "label": "WWII: Wehrmacht 1944",
+  "url": "https://github.com/xyperia/0ad-1944-mod",
+  "description": "WWII Wehrmacht 1944 faction mod for 0 A.D. 0.28.0",
+  "dependencies": ["0ad=0.28.0"]
+}

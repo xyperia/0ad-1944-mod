@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>0</Population>
+    <Resources>
+      <food>0</food>
+      <wood>85</wood>
+      <stone>0</stone>
+      <metal>240</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>450</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/usa/wreck_m24</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>M24 Chaffee Light Tank</GenericName>
+    <SpecificName>M24 Chaffee Light Tank</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Armour Mechanical Muzzle_cannon_75mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/usa/armour_m24.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>11.0</WalkSpeed>
+    <RunMultiplier>1.41</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>52.0</Pierce>
+        <Crush>2.5</Crush>
+        <Hack>45.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>105</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>75mm M6 Gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>250.0</Crush>
+      </Damage>
+      <MaxRange>130.0</MaxRange>
+      
+      <PrepareTime>500</PrepareTime>
+      <RepeatTime>5000</RepeatTime>
+      <Projectile>
+        <Speed>200.0</Speed>
+        <Spread>1.6</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_75mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.9</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>4.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>50.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <VehicleTurret>
+    <Template>units/usa/armour_m24_turret</Template>
+    <Offset x="0.0000" y="3.6231" z="0.6735"/>
+  </VehicleTurret>
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/english_us/tank/tank_select.xml</select>
+      <order_walk>voice/english_us/tank/tank_move.xml</order_walk>
+      <order_attack>voice/english_us/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/english_us/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/cannon_75mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.5</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>16.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/usa/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/usa/armour_m24.xml</Actor>
+  </VisualActor>
+</Entity>

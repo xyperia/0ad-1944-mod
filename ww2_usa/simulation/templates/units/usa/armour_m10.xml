@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>38</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>0</food>
+      <wood>95</wood>
+      <stone>0</stone>
+      <metal>320</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>500</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/usa/wreck_m10</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>M10 Wolverine Tank Destroyer</GenericName>
+    <SpecificName>M10 Wolverine Tank Destroyer</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank AntiTank Mechanical Muzzle_cannon_90mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/usa/armour_m10.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.5</WalkSpeed>
+    <RunMultiplier>1.29</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>55.0</Pierce>
+        <Crush>3.0</Crush>
+        <Hack>45.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>110</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>3-inch M7 Gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>400.0</Crush>
+      </Damage>
+      <MaxRange>160.0</MaxRange>
+      
+      <PrepareTime>700</PrepareTime>
+      <RepeatTime>6000</RepeatTime>
+      <Projectile>
+        <Speed>300.0</Speed>
+        <Spread>1.2</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_76mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.8</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>1.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>25.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <VehicleTurret>
+    <Template>units/usa/armour_m10_turret</Template>
+    <Offset x="0.0000" y="4.2177" z="-0.1524"/>
+  </VehicleTurret>
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/english_us/tank/tank_select.xml</select>
+      <order_walk>voice/english_us/tank/tank_move.xml</order_walk>
+      <order_attack>voice/english_us/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/english_us/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/cannon_76mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>6.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>18.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/usa/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/usa/armour_m10.xml</Actor>
+  </VisualActor>
+</Entity>

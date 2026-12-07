@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>42</BuildTime>
+    <Population>5</Population>
+    <Resources>
+      <food>0</food>
+      <wood>260</wood>
+      <stone>0</stone>
+      <metal>280</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1700</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>MAL (Flakvierling)</GenericName>
+    <SpecificName>MAL (Flakvierling)</SpecificName>
+    <Tooltip>Quadruple 2 cm Flakvierling: unlimited ammunition. Can switch back to its 10.5 cm gun. Keeps firing while under way. Carries up to 5 infantry.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_auto MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/ship_mal_flak.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>15.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>50.0</Pierce>
+        <Crush>4.0</Crush>
+        <Hack>50.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>130</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>2 cm Flakvierling 38</AttackName>
+      <Damage>
+        <Pierce>95.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>130.0</MaxRange>
+      
+      <PrepareTime>300</PrepareTime>
+      <RepeatTime>150</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>2.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <AmmoSupply>
+    <Max>50</Max>
+    <ResupplyTime>10000</ResupplyTime>
+    <Consumes>false</Consumes>
+    <Cost>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Cost>
+  </AmmoSupply>
+
+
+  <Footprint replace="">
+    <Square width="10.0" depth="36.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>5</Max>
+  </GarrisonHolder>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_20mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+  <Upgrade>
+    <ship_mal>
+      <Entity>units/wehrmacht/ship_mal</Entity>
+      <Tooltip>Switch to the 10.5 cm gun: high-explosive shells in bursts of 5, limited to 50 shells.</Tooltip>
+      <Time>3</Time>
+      <Cost>
+        <food>0</food>
+        <metal>0</metal>
+      </Cost>
+    </ship_mal>
+  </Upgrade>
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/ship_mal_flak.xml</Actor>
+  </VisualActor>
+</Entity>

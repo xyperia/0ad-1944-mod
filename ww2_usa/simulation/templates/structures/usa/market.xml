@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_market">
+  <Cost>
+    <BuildTime>120</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>200</wood>
+      <stone>100</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="13.0" depth="16.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="11.0" depth="14.0"/>
+  </Obstruction>
+  <Health>
+    <Max>2000</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>Rail Depot</GenericName>
+    <SpecificName>Rail Depot</SpecificName>
+    <Classes datatype="tokens">Market Economic Structure</Classes>
+    <Icon>structures/usa/market.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/usa/support_trader
+      -units/{civ}/support_trader
+    </Entities>
+  </Trainer>
+  <Researcher disable=""/>
+
+
+  <VisualActor>
+    <Actor>structures/usa/market.xml</Actor>
+  </VisualActor>
+</Entity>

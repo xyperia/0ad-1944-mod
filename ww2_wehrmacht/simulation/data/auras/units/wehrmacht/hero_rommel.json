@@ -1,0 +1,13 @@
+{
+	"type": "range",
+	"radius": 60,
+	"affects": ["Infantry", "Vehicle"],
+	"modifications": [
+		{ "value": "Attack/Ranged/Damage/Pierce", "multiply": 1.10 },
+		{ "value": "Attack/Ranged/Damage/Crush", "multiply": 1.10 },
+		{ "value": "UnitMotion/WalkSpeed", "multiply": 1.12 }
+	],
+	"auraName": "Ghost Division Élan",
+	"auraDescription": "Units in radius +10% attack damage and +12% movement speed.",
+	"overlayIcon": "art/textures/ui/session/auras/laurel.png"
+}

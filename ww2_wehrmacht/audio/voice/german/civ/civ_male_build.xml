@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<SoundGroup>
+	<Gain>0.85</Gain>
+	<Priority>85</Priority>
+	<ConeGain>1</ConeGain>
+	<Looping>0</Looping>
+	<RandOrder>1</RandOrder>
+	<RandGain>1</RandGain>
+	<GainUpper>0.95</GainUpper>
+	<GainLower>0.75</GainLower>
+	<RandPitch>1</RandPitch>
+	<PitchUpper>1.05</PitchUpper>
+	<PitchLower>0.95</PitchLower>
+	<Threshold>100</Threshold>
+	<Path>audio/voice/german/civ/</Path>
+	<Sound>german_army_build_1.ogg</Sound>
+	<Sound>german_army_build_2.ogg</Sound>
+	<Sound>german_army_build_3.ogg</Sound>
+	<Sound>german_army_build_4.ogg</Sound>
+	<Sound>german_army_build_5.ogg</Sound>
+</SoundGroup>

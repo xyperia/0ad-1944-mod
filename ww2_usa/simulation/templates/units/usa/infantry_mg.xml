@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_mg">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>80</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>95</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>110</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Machine Gunner</GenericName>
+    <SpecificName>Machine Gunner</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged Soldier Human Organic Muzzle_auto</Classes>
+    <Icon>units/usa/infantry_mg.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.5</WalkSpeed>
+    <RunMultiplier>1.69</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>90</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Browning M1919A4</AttackName>
+      <Damage>
+        <Pierce>60.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>120.0</MaxRange>
+      
+      <PrepareTime>1200</PrepareTime>
+      <RepeatTime>250</RepeatTime>
+      <Projectile>
+        <Speed>400.0</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/machine_gun.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/usa/infantry_mg.xml</Actor>
+  </VisualActor>
+</Entity>

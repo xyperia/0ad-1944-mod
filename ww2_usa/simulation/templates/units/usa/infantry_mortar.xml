@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_mortar">
+  <Cost>
+    <BuildTime>28</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>90</food>
+      <wood>45</wood>
+      <stone>0</stone>
+      <metal>110</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Mortar Team</GenericName>
+    <SpecificName>Mortar Team</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged Siege Human Organic Muzzle_mortar</Classes>
+    <Icon>units/usa/infantry_mortar.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>5.5</WalkSpeed>
+    <RunMultiplier>1.73</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>81mm M1 Mortar</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>220.0</Crush>
+      </Damage>
+      <MaxRange>260.0</MaxRange>
+      <MinRange>35.0</MinRange>
+      <PrepareTime>1500</PrepareTime>
+      <RepeatTime>5000</RepeatTime>
+      <Projectile>
+        <Speed>60.0</Speed>
+        <Spread>10.0</Spread>
+        <Gravity>40</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/howitzer_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>8.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>110.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/mortar.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/usa/infantry_mortar.xml</Actor>
+  </VisualActor>
+</Entity>

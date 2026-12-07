@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_smg">
+  <Cost>
+    <BuildTime>16</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>70</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>50</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>MP 40 Schütze</GenericName>
+    <SpecificName>MP 40 Schütze</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged Champion Human Organic Muzzle_auto</Classes>
+    <Icon>units/wehrmacht/infantry_smg.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.5</WalkSpeed>
+    <RunMultiplier>1.82</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.5</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>85</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>MP 40</AttackName>
+      <Damage>
+        <Pierce>40.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>50.0</MaxRange>
+      
+      <PrepareTime>250</PrepareTime>
+      <RepeatTime>320</RepeatTime>
+      <Projectile>
+        <Speed>300.0</Speed>
+        <Spread>4.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_mp40.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+  <Upgrade>
+    <officer_sergeant>
+      <Entity>units/wehrmacht/officer_sergeant</Entity>
+      <Time>12</Time>
+      <Cost>
+        <food>70</food>
+        <metal>40</metal>
+      </Cost>
+    </officer_sergeant>
+  </Upgrade>
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/infantry_smg.xml</Actor>
+  </VisualActor>
+</Entity>

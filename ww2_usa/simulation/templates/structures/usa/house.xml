@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_house">
+  <Cost>
+    <BuildTime>40</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>75</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="11.0" depth="11.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="9.0" depth="9.0"/>
+  </Obstruction>
+  <Health>
+    <Max>500</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>Squad Tent</GenericName>
+    <SpecificName>Squad Tent</SpecificName>
+    <Classes datatype="tokens">House Civic Structure</Classes>
+    <Icon>structures/usa/house.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      -units/{civ}/support_civilian_house
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -health_civilians_01
+      -pop_house_01
+      -pop_house_02
+      -unlock_civilians_house_generic
+      -unlock_civilians_house_kush
+    </Technologies>
+  </Researcher>
+  <Population>
+    <Bonus>10</Bonus>
+  </Population>
+
+
+  <VisualActor>
+    <Actor>structures/usa/house.xml</Actor>
+  </VisualActor>
+</Entity>

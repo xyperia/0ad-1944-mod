@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>65</BuildTime>
+    <Population>8</Population>
+    <Resources>
+      <food>0</food>
+      <wood>420</wood>
+      <stone>0</stone>
+      <metal>620</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>3000</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Fletcher Class Destroyer</GenericName>
+    <SpecificName>Fletcher Class Destroyer</SpecificName>
+    <Tooltip>Missile ship. It cannot fire on its own: a Radio Operator calls its missile strike on a spot in the operator's line of sight (300 metal, missiles launch 10 seconds after the call, massive damage in a large radius, 5 minute reload per ship). Carries up to 50 infantry.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Transport Mechanical</Classes>
+    <Icon>units/usa/ship_fletcher.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>15.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>60.0</Pierce>
+        <Crush>5.0</Crush>
+        <Hack>60.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>120</Range>
+  </Vision>
+  <Attack disable=""/>
+
+
+
+  <NavalStrike>
+    <Cost>
+      <metal>300</metal>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+    </Cost>
+    <Cooldown>300000</Cooldown>
+    <Delay>10000</Delay>
+    <Missiles>8</Missiles>
+    <Interval>250</Interval>
+    <Radius>14.0</Radius>
+    <BlastRadius>18.0</BlastRadius>
+    <Crush>600.0</Crush>
+  </NavalStrike>
+  <Footprint replace="">
+    <Square width="9.0" depth="44.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>50</Max>
+  </GarrisonHolder>
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/usa/ship_fletcher.xml</Actor>
+  </VisualActor>
+</Entity>

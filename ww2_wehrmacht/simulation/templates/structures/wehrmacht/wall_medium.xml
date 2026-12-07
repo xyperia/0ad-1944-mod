@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_wall_medium">
+  <Identity>
+    <Civ>wehrmacht</Civ>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/wehrmacht/wall_medium.xml</Actor>
+  </VisualActor>
+</Entity>

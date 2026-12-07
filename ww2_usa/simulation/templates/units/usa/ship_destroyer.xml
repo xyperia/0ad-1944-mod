@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_ship_ww2">
+  <Cost>
+    <BuildTime>45</BuildTime>
+    <Population>5</Population>
+    <Resources>
+      <food>0</food>
+      <wood>280</wood>
+      <stone>0</stone>
+      <metal>340</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1800</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Destroyer</GenericName>
+    <SpecificName>Destroyer</SpecificName>
+    <Tooltip>3-inch anti-tank gun: bursts of 5 high-explosive shells, 4 seconds between bursts, 50 shells until Resupply (10 seconds, 100 metal). Can switch to its .50 cal machine gun. Keeps firing while under way. Carries up to 5 infantry.</Tooltip>
+    <Classes datatype="tokens">Ship Warship Mechanical Muzzle_cannon_90mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/usa/ship_destroyer.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>16.0</WalkSpeed>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>50.0</Pierce>
+        <Crush>4.0</Crush>
+        <Hack>50.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>130</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>3-inch/50 naval gun</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>120.0</Crush>
+      </Damage>
+      <MaxRange>160.0</MaxRange>
+      
+      <PrepareTime>500</PrepareTime>
+      <RepeatTime>400</RepeatTime>
+      <Projectile>
+        <Speed>220.0</Speed>
+        <Spread>4.0</Spread>
+        <Gravity>20</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>3.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>60.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+  <BurstFire>
+    <Shots>5</Shots>
+    <ReloadTime>4000</ReloadTime>
+  </BurstFire>
+  <ShootWhileMoving/>
+  <AmmoSupply>
+    <Max>50</Max>
+    <ResupplyTime>10000</ResupplyTime>
+    <Consumes>true</Consumes>
+    <Cost>
+      <food>0</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Cost>
+  </AmmoSupply>
+
+
+  <Footprint replace="">
+    <Square width="8.0" depth="34.0"/>
+    <Height>8.0</Height>
+    <MaxSpawnDistance>10</MaxSpawnDistance>
+  </Footprint>
+  <GarrisonHolder>
+    <Max>5</Max>
+  </GarrisonHolder>
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/cannon_76mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+  <Upgrade>
+    <ship_destroyer_mg>
+      <Entity>units/usa/ship_destroyer_mg</Entity>
+      <Tooltip>Switch to the .50 cal Browning machine gun: unlimited ammunition, fast fire against infantry and light craft.</Tooltip>
+      <Time>3</Time>
+      <Cost>
+        <food>0</food>
+        <metal>0</metal>
+      </Cost>
+    </ship_destroyer_mg>
+  </Upgrade>
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/usa/ship_destroyer.xml</Actor>
+  </VisualActor>
+</Entity>

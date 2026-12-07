@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Cost>
+    <BuildTime>36</BuildTime>
+    <Population>4</Population>
+    <Resources>
+      <food>0</food>
+      <wood>100</wood>
+      <stone>0</stone>
+      <metal>235</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>300</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_lefh18</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>10.5 cm leFH 18 Field Howitzer (Packed)</GenericName>
+    <SpecificName>10.5 cm leFH 18 Field Howitzer (Packed)</SpecificName>
+    <Classes datatype="tokens">Siege Artillery Mechanical</Classes>
+    <Icon>units/wehrmacht/artillery_lefh18_packed.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>15.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>10.5 cm leFH 18</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>300.0</Crush>
+      </Damage>
+      <MaxRange>285.0</MaxRange>
+      <MinRange>40.0</MinRange>
+      <PrepareTime>1600</PrepareTime>
+      <RepeatTime>8000</RepeatTime>
+      <Projectile>
+        <Speed>70.0</Speed>
+        <Spread>14.0</Spread>
+        <Gravity>35</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>10.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>100.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+
+  <Pack>
+    <Entity>units/wehrmacht/artillery_lefh18</Entity>
+    <Time>4000</Time>
+    <State>packed</State>
+  </Pack>
+  <VisualActor>
+    <Actor>units/wehrmacht/artillery_lefh18_packed.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,98 @@
+{
+    "Code": "usa",
+    "Culture": "ww2",
+    "Music": [
+        {
+            "File": "The_Caissons_Go_Rolling_Along.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "Colonel_Bogey_March.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "American_Patrol.ogg",
+            "Type": "peace"
+        },
+        {
+            "File": "The_Stars_and_Stripes_Forever.ogg",
+            "Type": "battle"
+        },
+        {
+            "File": "The_Battle_Hymn_of_the_Republic.ogg",
+            "Type": "battle"
+        }
+    ],
+    "CivBonuses": [
+        {
+            "Name": "Arsenal of Democracy",
+            "History": "American factories, standardized mass-production methods, and logistical lines supplied armies across multiple global theaters.",
+            "Description": "Armored vehicles and motorized units produce rapidly."
+        },
+        {
+            "Name": "M1 Garand Standardization",
+            "History": "The United States was the only major combatant in WWII to equip every regular infantry rifleman with a standard-issue semi-automatic rifle.",
+            "Description": "Riflemen output high firepower and rapid semi-automatic fire."
+        },
+        {
+            "Name": "Battlefield NCO Leadership",
+            "History": "Non-commissioned officers and field lieutenants exercised tactical initiative on the frontline.",
+            "Description": "Promote veteran soldiers to Corporal, Sergeant, and Lieutenant for tactical auras."
+        }
+    ],
+    "WallSets": [
+        "structures/usa/wallset_sandbag",
+        "structures/wallset_palisade"
+    ],
+    "StartEntities": [
+        {
+            "Template": "structures/usa/civil_centre"
+        },
+        {
+            "Template": "units/usa/combat_engineer",
+            "Count": 4
+        },
+        {
+            "Template": "units/usa/infantry_rifleman_b",
+            "Count": 4
+        }
+    ],
+    "AINames": [
+        "Dwight D. Eisenhower",
+        "George S. Patton",
+        "Omar Bradley",
+        "Douglas MacArthur",
+        "Matthew Ridgway",
+        "Courtney Hodges",
+        "J. Lawton Collins",
+        "Troy H. Middleton",
+        "Lucian Truscott",
+        "Alexander Patch"
+    ],
+    "SkirmishReplacements": {
+        "skirmish/units/default_cavalry": "units/usa/armour_stuart",
+        "skirmish/units/default_infantry_melee_b": "units/usa/infantry_smg",
+        "skirmish/units/default_infantry_ranged_b": "units/usa/infantry_rifleman_b",
+        "skirmish/units/default_support_civilian": "units/usa/combat_engineer",
+        "skirmish/units/default_support_female_citizen": "units/usa/combat_engineer",
+        "skirmish/units/default_siege_ram": "units/usa/armour_sherman",
+        "skirmish/units/default_ship_scout": "units/usa/ship_lci",
+        "skirmish/units/default_ship_arrow": "units/usa/ship_destroyer",
+        "skirmish/structures/default_house_10": "structures/{civ}/house",
+        "skirmish/structures/default_house_5": "structures/{civ}/house",
+        "skirmish/structures/default_outpost": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_sentry_tower": "structures/{civ}/sentry_tower",
+        "skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+        "skirmish/structures/default_barracks": "structures/{civ}/barracks",
+        "skirmish/structures/default_arsenal": "structures/{civ}/arsenal",
+        "skirmish/structures/default_civil_centre": "structures/{civ}/civil_centre",
+        "skirmish/structures/default_farmstead": "structures/{civ}/farmstead",
+        "skirmish/structures/default_field": "structures/{civ}/field",
+        "skirmish/structures/default_forge": "structures/{civ}/forge",
+        "skirmish/structures/default_fortress": "structures/{civ}/fortress",
+        "skirmish/structures/default_market": "structures/{civ}/market",
+        "skirmish/structures/default_storehouse": "structures/{civ}/storehouse",
+        "skirmish/structures/default_temple": "structures/{civ}/temple"
+    },
+    "SelectableInGameSetup": true
+}

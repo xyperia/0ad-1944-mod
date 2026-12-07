@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_siege">
+  <Cost>
+    <BuildTime>44</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>0</food>
+      <wood>105</wood>
+      <stone>0</stone>
+      <metal>350</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>340</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_wespe</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Wespe 10.5 cm leFH 18/2</GenericName>
+    <SpecificName>Wespe 10.5 cm leFH 18/2</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Siege Artillery Armour Mechanical Muzzle_cannon_105mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/armour_wespe.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.31</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>40.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>32.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>110</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>10.5 cm leFH 18/2</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>300</Crush>
+      </Damage>
+      <MaxRange>300.0</MaxRange>
+      <MinRange>50.0</MinRange>
+      <PrepareTime>1500</PrepareTime>
+      <RepeatTime>8000</RepeatTime>
+      <Projectile>
+        <Speed>70.0</Speed>
+        <Spread>15.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_large.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.2</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>10.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>120</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/german/tank/tank_select.xml</select>
+      <order_walk>voice/german/tank/tank_move.xml</order_walk>
+      <order_attack>voice/german/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/german/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/howitzer_105mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_large.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>6.5</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>20.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/wehrmacht/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_wespe.xml</Actor>
+  </VisualActor>
+</Entity>

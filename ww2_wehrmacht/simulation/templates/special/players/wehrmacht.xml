@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <EntityLimits>
+    <Limits>
+      <Corporal>10</Corporal>
+      <Sergeant>6</Sergeant>
+      <Lieutenant>3</Lieutenant>
+      <Hero>1</Hero>
+      <Tiger>4</Tiger>
+      <KingTiger>2</KingTiger>
+    </Limits>
+  </EntityLimits>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <GenericName>Wehrmacht 1944</GenericName>
+    <History>The German Army (Heer) and Navy (Kriegsmarine) of 1944: disciplined grenadier squads built around the belt-fed MG 42, backed by Panzer IV, Panther and Tiger tanks, assault guns and tank destroyers, Nebelwerfer rocket batteries, and a coastal navy of landing lighters, gun carriers, torpedo boats and S-Boote.</History>
+    <Icon>emblems/emblem_wehrmacht.png</Icon>
+  </Identity>
+</Entity>

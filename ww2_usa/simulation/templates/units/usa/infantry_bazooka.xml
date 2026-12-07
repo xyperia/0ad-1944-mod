@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_bazooka">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>65</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>90</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Bazooka Team</GenericName>
+    <SpecificName>Bazooka Team</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged AntiTank Human Organic Muzzle_bazooka</Classes>
+    <Icon>units/usa/infantry_bazooka.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.0</WalkSpeed>
+    <RunMultiplier>1.71</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>85</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>M9A1 Bazooka</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>300.0</Crush>
+      </Damage>
+      <MaxRange>70.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6000</RepeatTime>
+      <Projectile>
+        <Speed>80.0</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>10</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bazooka_rocket.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.8</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>1.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>150.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/bazooka.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/usa/infantry_bazooka.xml</Actor>
+  </VisualActor>
+</Entity>

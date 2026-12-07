@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Twin50">
+      <mesh>props/usa/ship_turret_twin50.pmd</mesh>
+      <textures>
+        <texture file="props/usa/ship_turret_twin50.png" name="baseTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

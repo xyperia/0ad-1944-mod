@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>26</BuildTime>
+    <Population>0</Population>
+    <Resources>
+      <food>0</food>
+      <wood>80</wood>
+      <stone>0</stone>
+      <metal>200</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>480</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_panzer3</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Panzer III Ausf. L</GenericName>
+    <SpecificName>Panzer III Ausf. L</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Armour Mechanical Muzzle_cannon_37mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/armour_panzer3.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>10.0</WalkSpeed>
+    <RunMultiplier>1.4</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>52.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>42.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>105</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>5 cm KwK 39 L/60</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>140</Crush>
+      </Damage>
+      <MaxRange>115.0</MaxRange>
+      
+      <PrepareTime>400</PrepareTime>
+      <RepeatTime>3200</RepeatTime>
+      <Projectile>
+        <Speed>260.0</Speed>
+        <Spread>1.8</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_37mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.6</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>2.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>32</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <VehicleTurret>
+    <Template>units/wehrmacht/armour_panzer3_turret</Template>
+    <Offset x="-0.0000" y="3.4784" z="0.2016"/>
+  </VehicleTurret>
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/german/tank/tank_select.xml</select>
+      <order_walk>voice/german/tank/tank_move.xml</order_walk>
+      <order_attack>voice/german/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/german/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/ger_50mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>14.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/wehrmacht/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_panzer3.xml</Actor>
+  </VisualActor>
+</Entity>

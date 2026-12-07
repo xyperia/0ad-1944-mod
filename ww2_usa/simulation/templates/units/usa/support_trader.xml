@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_trader">
+  <Cost>
+    <BuildTime>18</BuildTime>
+    <Population>2</Population>
+    <Resources>
+      <food>40</food>
+      <wood>90</wood>
+      <stone>0</stone>
+      <metal>20</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>250</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/usa/wreck_gmc</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <Lang>english_us</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>GMC 2.5-ton Supply Truck</GenericName>
+    <SpecificName>GMC 2.5-ton Supply Truck</SpecificName>
+    <Classes datatype="tokens">Support Trader Vehicle Mechanical</Classes>
+    <Icon>units/usa/support_trader.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>9.0</WalkSpeed>
+    <RunMultiplier>1.5</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>10.0</Pierce>
+        <Crush>1.0</Crush>
+        <Hack>5.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>80</Range>
+  </Vision>
+  <Attack disable=""/>
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>10.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+
+
+  <VisualActor>
+    <Actor>units/usa/support_trader.xml</Actor>
+  </VisualActor>
+</Entity>

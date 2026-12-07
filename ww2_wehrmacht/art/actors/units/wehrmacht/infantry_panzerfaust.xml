@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/wehrmacht/infantry_panzerfaust.pmd</mesh>
+      <textures>
+        <texture file="skeletal/wehrmacht/infantry_bar.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="biped/wehrmacht/bazooka_idle_1.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/bazooka_idle_2.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/bazooka_idle_3.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/bazooka_walk.psa" name="walk" speed="37"/>
+        <animation file="biped/wehrmacht/bazooka_run.psa" name="run" speed="24"/>
+        <animation event="0.2" file="biped/wehrmacht/attack_ranged_bazooka.psa" name="attack_ranged" speed="100"/>
+        <animation file="biped/wehrmacht/bazooka_death_1.psa" name="death" speed="100"/>
+        <animation file="biped/wehrmacht/bazooka_death_2.psa" name="death" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

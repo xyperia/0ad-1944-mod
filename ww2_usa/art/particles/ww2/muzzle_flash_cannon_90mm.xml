@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<particles>
+    <texture>art/textures/particles/muzzle_flash.png</texture>
+    <blend mode="add"/>
+    <constant name="emissionrate" value="65.0"/>
+    <uniform name="lifetime" min="0.07" max="0.13"/>
+    <uniform name="position.x" min="-0.12" max="0.12"/>
+    <uniform name="position.z" min="-0.12" max="0.12"/>
+    <constant name="position.y" value="0.0"/>
+    <uniform name="angle" min="-3.14" max="3.14"/>
+    <uniform name="velocity.y" min="0.0" max="0.6"/>
+    <uniform name="size" min="2.2" max="3.8"/>
+    <constant name="color.r" value="1.0"/>
+    <constant name="color.g" value="0.72"/>
+    <constant name="color.b" value="0.25"/>
+</particles>

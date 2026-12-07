@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <EntityLimits>
+    <Limits>
+      <Corporal>10</Corporal>
+      <Sergeant>6</Sergeant>
+      <Lieutenant>3</Lieutenant>
+      <Hero>1</Hero>
+    </Limits>
+  </EntityLimits>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>US Army 1944</GenericName>
+    <History>The United States Army in the European and Pacific Theaters of World War II, fielding motorized infantry squads armed with M1 Garand semi-automatic rifles, Thompson submachine guns, Browning automatic rifles and machine guns, backed by mass-produced Sherman and Stuart tanks, tank destroyers, and devastating artillery.</History>
+    <Icon>emblems/emblem_usa.png</Icon>
+  </Identity>
+</Entity>

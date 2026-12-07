@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_civil_centre">
+  <Cost>
+    <BuildTime>250</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>300</wood>
+      <stone>200</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="10.0" depth="21.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="8.0" depth="19.0"/>
+  </Obstruction>
+  <Health>
+    <Max>5000</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>Headquarters</GenericName>
+    <SpecificName>Headquarters</SpecificName>
+    <Classes datatype="tokens">CivilCentre Civic Structure</Classes>
+    <Icon>structures/usa/civil_centre.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/usa/combat_engineer
+      units/usa/infantry_rifleman_b
+      -units/{native}/support_civilian
+    </Entities>
+  </Trainer>
+
+
+  <VisualActor>
+    <Actor>structures/usa/civil_centre.xml</Actor>
+  </VisualActor>
+</Entity>

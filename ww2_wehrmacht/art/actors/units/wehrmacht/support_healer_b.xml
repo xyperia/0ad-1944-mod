@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/wehrmacht/infantry_observ.pmd</mesh>
+      <textures>
+        <texture file="skeletal/wehrmacht/infantry_medic.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/wehrmacht/medic_bag.xml" attachpoint="extra1"/>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="biped/wehrmacht/medic_idle_1.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/medic_idle_2.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/medic_idle_3.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/medic_walk.psa" name="walk" speed="37"/>
+        <animation file="biped/wehrmacht/medic_run.psa" name="run" speed="24"/>
+        <animation file="biped/wehrmacht/medic_death_1.psa" name="death" speed="100"/>
+        <animation file="biped/wehrmacht/medic_death_2.psa" name="death" speed="100"/>
+        <animation file="biped/wehrmacht/heal.psa" name="heal" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

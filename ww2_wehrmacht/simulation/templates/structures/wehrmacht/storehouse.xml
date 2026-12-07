@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_storehouse">
+  <Cost>
+    <BuildTime>60</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>100</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="13.0" depth="14.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="11.0" depth="12.5"/>
+  </Obstruction>
+  <Health>
+    <Max>1000</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <GenericName>Versorgungsbunker</GenericName>
+    <SpecificName>Versorgungsbunker</SpecificName>
+    <Classes datatype="tokens">Storehouse Economic Structure</Classes>
+    <Icon>structures/wehrmacht/storehouse.png</Icon>
+  </Identity>
+
+
+
+  <VisualActor>
+    <Actor>structures/wehrmacht/storehouse.xml</Actor>
+  </VisualActor>
+</Entity>

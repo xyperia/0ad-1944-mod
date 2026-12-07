@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>28</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>0</food>
+      <wood>70</wood>
+      <stone>0</stone>
+      <metal>230</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>380</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_marder</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Marder III</GenericName>
+    <SpecificName>Marder III</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank AntiTank Mechanical Muzzle_cannon_75mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/armour_marder.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>9.5</WalkSpeed>
+    <RunMultiplier>1.32</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>35.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>30.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>105</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>7.5 cm Pak 40</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>330</Crush>
+      </Damage>
+      <MaxRange>160.0</MaxRange>
+      
+      <PrepareTime>600</PrepareTime>
+      <RepeatTime>5200</RepeatTime>
+      <Projectile>
+        <Speed>300.0</Speed>
+        <Spread>1.3</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_75mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>0.9</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>3.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>40</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/german/tank/tank_select.xml</select>
+      <order_walk>voice/german/tank/tank_move.xml</order_walk>
+      <order_attack>voice/german/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/german/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/ger_75mm_long.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_medium.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>5.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>12.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/wehrmacht/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_marder.xml</Actor>
+  </VisualActor>
+</Entity>

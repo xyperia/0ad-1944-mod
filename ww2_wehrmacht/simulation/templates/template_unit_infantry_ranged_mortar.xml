@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Attack>
+    <Ranged>
+      <AttackName>Mortar</AttackName>
+      <Damage>
+        <Crush>120.0</Crush>
+      </Damage>
+      <MaxRange>200</MaxRange>
+      <MinRange>40</MinRange>
+      <PrepareTime>1500</PrepareTime>
+      <RepeatTime>5000</RepeatTime>
+      <Projectile>
+        <Speed>60</Speed>
+        <Spread>12.0</Spread>
+        <Gravity>40</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="1"/>
+        <ActorName>projectiles/howitzer_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>6.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>60.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+</Entity>

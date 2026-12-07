@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/wehrmacht/infantry_engineer_tool.pmd</mesh>
+      <textures>
+        <texture file="skeletal/wehrmacht/infantry.png" name="baseTex"/>
+      </textures>
+      <props>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="0" name="build">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="repair">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_tree">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_rock">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_ruins">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_ore">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_grain">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_fruit">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="gather_meat">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="attack_melee">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="attack_slaughter">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="0" name="attack_capture">
+      <props>
+        <prop actor="props/wehrmacht/tools/shovel.xml" attachpoint="tool"/>
+      </props>
+    </variant>
+    <variant frequency="1" name="Default"/>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="biped/wehrmacht/engineer_idle_1.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/engineer_idle_2.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/engineer_idle_3.psa" name="idle" speed="80"/>
+        <animation file="biped/wehrmacht/engineer_walk.psa" name="walk" speed="37"/>
+        <animation file="biped/wehrmacht/engineer_run.psa" name="run" speed="24"/>
+        <animation event="0.4" file="biped/wehrmacht/attack_melee_engineer.psa" name="attack_melee" speed="100"/>
+        <animation event="0.4" file="biped/wehrmacht/attack_melee_engineer.psa" name="attack_slaughter" speed="100"/>
+        <animation event="0.4" file="biped/wehrmacht/attack_melee_engineer.psa" name="attack_capture" speed="100"/>
+        <animation file="biped/wehrmacht/engineer_death_1.psa" name="death" speed="100"/>
+        <animation file="biped/wehrmacht/engineer_death_2.psa" name="death" speed="100"/>
+        <animation file="biped/wehrmacht/build.psa" name="build" speed="100"/>
+        <animation file="biped/wehrmacht/repair.psa" name="repair" speed="100"/>
+        <animation file="biped/wehrmacht/gather_wood.psa" name="gather_tree" speed="100"/>
+        <animation file="biped/wehrmacht/gather_rock.psa" name="gather_rock" speed="100"/>
+        <animation file="biped/wehrmacht/gather_ore.psa" name="gather_ruins" speed="100"/>
+        <animation file="biped/wehrmacht/gather_ore.psa" name="gather_ore" speed="100"/>
+        <animation file="biped/wehrmacht/gather_grain.psa" name="gather_grain" speed="100"/>
+        <animation file="biped/wehrmacht/gather_fruit.psa" name="gather_fruit" speed="100"/>
+        <animation file="biped/wehrmacht/gather_meat.psa" name="gather_meat" speed="100"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

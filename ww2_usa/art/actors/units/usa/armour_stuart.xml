@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/usa/armour_stuart.pmd</mesh>
+      <textures>
+        <texture file="skeletal/usa/m5_stuart.png" name="baseTex"/>
+      </textures>
+      <props>
+      </props>
+    </variant>
+  </group>
+  <group>
+    <variant frequency="1" name="Animations">
+      <animations>
+        <animation file="mechanical/usa/armour_stuart_idle.psa" name="idle" speed="100"/>
+        <animation file="mechanical/usa/armour_stuart_walk.psa" name="walk" speed="15"/>
+        <animation file="mechanical/usa/armour_stuart_run.psa" name="run" speed="15"/>
+      </animations>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

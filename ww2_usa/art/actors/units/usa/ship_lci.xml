@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant frequency="1" name="Base">
+      <mesh>skeletal/usa/ship_lci.pmd</mesh>
+      <textures>
+        <texture file="skeletal/usa/ship_lci.png" name="baseTex"/>
+      </textures>
+      <props>
+        <prop actor="props/special/muzzle_flash.xml" attachpoint="loaded-projectile"/>
+        <prop actor="props/usa/ship_turret_twin50.xml" attachpoint="turret_1"/>
+        <prop actor="props/usa/ship_turret_twin50.xml" attachpoint="turret_3"/>
+        <prop actor="props/usa/ship_turret_twin50.xml" attachpoint="turret_4"/>
+      </props>
+    </variant>
+  </group>
+  <material>player_trans.xml</material>
+</actor>

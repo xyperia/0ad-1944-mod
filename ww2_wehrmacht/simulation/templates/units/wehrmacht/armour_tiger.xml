@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>58</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>150</wood>
+      <stone>0</stone>
+      <metal>560</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>950</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_tiger</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Tiger I</GenericName>
+    <SpecificName>Tiger I</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank Armour Mechanical Muzzle_cannon_90mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/armour_tiger.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.0</WalkSpeed>
+    <RunMultiplier>1.36</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>85.0</Pierce>
+        <Crush>4.5</Crush>
+        <Hack>70.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>115</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>8.8 cm KwK 36 L/56</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>440</Crush>
+      </Damage>
+      <MaxRange>180.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6500</RepeatTime>
+      <Projectile>
+        <Speed>350.0</Speed>
+        <Spread>1.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_90mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.1</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>2.8</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>60</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+  <ShootWhileMoving/>
+  <VehicleTurret>
+    <Template>units/wehrmacht/armour_tiger_turret</Template>
+    <Offset x="0.0075" y="4.1842" z="-0.3168"/>
+  </VehicleTurret>
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/german/tank/tank_select.xml</select>
+      <order_walk>voice/german/tank/tank_move.xml</order_walk>
+      <order_attack>voice/german/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/german/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/ger_88mm.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_large.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>7.0</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>24.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/wehrmacht/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+  <TrainingRestrictions>
+    <Category>Tiger</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_tiger.xml</Actor>
+  </VisualActor>
+</Entity>

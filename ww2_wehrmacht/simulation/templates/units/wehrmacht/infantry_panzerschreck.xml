@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged_bazooka">
+  <Cost>
+    <BuildTime>22</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>70</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>100</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Panzerschreck-Trupp</GenericName>
+    <SpecificName>Panzerschreck-Trupp</SpecificName>
+    <Classes datatype="tokens">Infantry Ranged AntiTank Human Organic Muzzle_bazooka</Classes>
+    <Icon>units/wehrmacht/infantry_panzerschreck.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>7.0</WalkSpeed>
+    <RunMultiplier>1.71</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>1.0</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>1.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>85</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>Raketenpanzerbüchse 54</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>340.0</Crush>
+      </Damage>
+      <MaxRange>80.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6500</RepeatTime>
+      <Projectile>
+        <Speed>80.0</Speed>
+        <Spread>3.0</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>1.5</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>170.0</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_panzerschreck.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_small.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/infantry_panzerschreck.xml</Actor>
+  </VisualActor>
+</Entity>

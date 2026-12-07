@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_farmstead">
+  <Cost>
+    <BuildTime>60</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>100</wood>
+      <stone>0</stone>
+      <metal>0</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="9.5" depth="15.0"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="7.5" depth="13.0"/>
+  </Obstruction>
+  <Health>
+    <Max>1000</Max>
+  </Health>
+  <Identity>
+    <Civ>usa</Civ>
+    <GenericName>Mess / Farm Depot</GenericName>
+    <SpecificName>Mess / Farm Depot</SpecificName>
+    <Classes datatype="tokens">Farmstead Economic Structure</Classes>
+    <Icon>structures/usa/farmstead.png</Icon>
+  </Identity>
+
+
+
+  <VisualActor>
+    <Actor>structures/usa/farmstead.xml</Actor>
+  </VisualActor>
+</Entity>

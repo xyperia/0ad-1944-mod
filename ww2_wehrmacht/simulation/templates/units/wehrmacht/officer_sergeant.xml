@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_officer">
+  <Cost>
+    <BuildTime>25</BuildTime>
+    <Population>1</Population>
+    <Resources>
+      <food>115</food>
+      <wood>0</wood>
+      <stone>0</stone>
+      <metal>85</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>135</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Feldwebel</GenericName>
+    <SpecificName>Feldwebel</SpecificName>
+    <Classes datatype="tokens">Infantry Officer Sergeant Human Organic Muzzle_auto</Classes>
+    <Icon>units/wehrmacht/officer_sergeant.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.88</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>2.5</Pierce>
+        <Crush>0.0</Crush>
+        <Hack>2.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>MP 40</AttackName>
+      <Damage>
+        <Pierce>45.0</Pierce>
+        <Crush>0.0</Crush>
+      </Damage>
+      <MaxRange>55.0</MaxRange>
+      
+      <PrepareTime>250</PrepareTime>
+      <RepeatTime>300</RepeatTime>
+      <Projectile>
+        <Speed>300.0</Speed>
+        <Spread>3.5</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/bullet_tracer.xml</ActorName>
+
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <attack_ranged>attack/weapon/ger_mp40.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/bullet_impact.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+  <Auras datatype="tokens">
+    units/officer_sergeant
+  </Auras>
+  <Promotion disable=""/>
+  <Upgrade>
+    <officer_lieutenant>
+      <Entity>units/wehrmacht/officer_lieutenant</Entity>
+      <Time>12</Time>
+      <Cost>
+        <food>80</food>
+        <metal>50</metal>
+      </Cost>
+    </officer_lieutenant>
+  </Upgrade>
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <TrainingRestrictions>
+    <Category>Sergeant</Category>
+  </TrainingRestrictions>
+
+  <VisualActor>
+    <Actor>units/wehrmacht/officer_sergeant.xml</Actor>
+  </VisualActor>
+</Entity>

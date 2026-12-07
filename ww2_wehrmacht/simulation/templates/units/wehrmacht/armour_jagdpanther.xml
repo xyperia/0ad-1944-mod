@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_vehicle_tank">
+  <Cost>
+    <BuildTime>52</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>130</wood>
+      <stone>0</stone>
+      <metal>480</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>700</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_jagdpanther</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>Jagdpanther</GenericName>
+    <SpecificName>Jagdpanther</SpecificName>
+    <Classes datatype="tokens">Vehicle Tank AntiTank Mechanical Muzzle_cannon_90mm MuzzleSoundOnSpawn</Classes>
+    <Icon>units/wehrmacht/armour_jagdpanther.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>8.0</WalkSpeed>
+    <RunMultiplier>1.31</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>80.0</Pierce>
+        <Crush>4.0</Crush>
+        <Hack>65.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>118</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>8.8 cm PaK 43 L/71</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>520</Crush>
+      </Damage>
+      <MaxRange>190.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6500</RepeatTime>
+      <Projectile>
+        <Speed>380.0</Speed>
+        <Spread>0.9</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion_90mm.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.1</ImpactAnimationLifetime>
+      </Projectile>
+      <Splash>
+        <Shape>Circular</Shape>
+        <Range>3.0</Range>
+        <FriendlyFire>false</FriendlyFire>
+        <Damage>
+          <Crush>70</Crush>
+        </Damage>
+      </Splash>
+    </Ranged>
+  </Attack>
+
+
+
+
+
+  <Sound>
+    <SoundGroups>
+      <select>voice/german/tank/tank_select.xml</select>
+      <order_walk>voice/german/tank/tank_move.xml</order_walk>
+      <order_attack>voice/german/tank/tank_attack.xml</order_attack>
+      <order_attack_move>voice/german/tank/tank_attack.xml</order_attack_move>
+      <attack_ranged>attack/weapon/ger_88mm_l71.xml</attack_ranged>
+      <attack_impact_ranged>attack/impact/he_explosion_large.xml</attack_impact_ranged>
+    </SoundGroups>
+  </Sound>
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+  <DeathDamage>
+    <Shape>Circular</Shape>
+    <Range>6.5</Range>
+    <FriendlyFire>true</FriendlyFire>
+    <Damage>
+      <Crush>22.0</Crush>
+    </Damage>
+  </DeathDamage>
+  <VehicleExplosion/>
+  <CrushTrees>
+    <Radius>2.0</Radius>
+    <Interval>100</Interval>
+    <Sound>attack/impact/tree_crush.xml</Sound>
+    <Effect>special/tree_crush_fx</Effect>
+  </CrushTrees>
+  <GarrisonHolder replace="">
+    <Max>5</Max>
+    <List datatype="tokens">TankCrew</List>
+    <EjectClassesOnDestroy datatype="tokens">TankCrew</EjectClassesOnDestroy>
+    <BuffHeal>0</BuffHeal>
+    <LoadingRange>3</LoadingRange>
+    <EjectHealth>0.0</EjectHealth>
+  </GarrisonHolder>
+  <TankCrew>
+    <InitialCrew>3</InitialCrew>
+    <CrewTemplate>units/wehrmacht/infantry_tank_crew</CrewTemplate>
+    <MoveMin>1</MoveMin>
+    <FireMin>3</FireMin>
+    <FastReloadCrew>4</FastReloadCrew>
+    <FastestReloadCrew>5</FastestReloadCrew>
+    <FastReloadMultiplier>0.80</FastReloadMultiplier>
+    <FastestReloadMultiplier>0.65</FastestReloadMultiplier>
+  </TankCrew>
+
+
+  <VisualActor>
+    <Actor>units/wehrmacht/armour_jagdpanther.xml</Actor>
+  </VisualActor>
+</Entity>

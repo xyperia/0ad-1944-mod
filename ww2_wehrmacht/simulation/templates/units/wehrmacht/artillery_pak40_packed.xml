@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege">
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Population>3</Population>
+    <Resources>
+      <food>0</food>
+      <wood>85</wood>
+      <stone>0</stone>
+      <metal>195</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>300</Max>
+    <DeathType>vanish</DeathType>
+    <SpawnEntityOnDeath>structures/wehrmacht/wreck_pak40</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <Lang>german</Lang>
+    <Phenotype>male</Phenotype>
+    <GenericName>7.5 cm PaK 40 Anti-Tank Gun (Packed)</GenericName>
+    <SpecificName>7.5 cm PaK 40 Anti-Tank Gun (Packed)</SpecificName>
+    <Classes datatype="tokens">Siege AntiTank Artillery Mechanical</Classes>
+    <Icon>units/wehrmacht/artillery_pak40_packed.png</Icon>
+    <Requirements disable=""/>
+  </Identity>
+  <UnitMotion>
+    <WalkSpeed>6.0</WalkSpeed>
+    <RunMultiplier>1.33</RunMultiplier>
+  </UnitMotion>
+  <Resistance>
+    <Entity>
+      <Damage>
+        <Pierce>20.0</Pierce>
+        <Crush>2.0</Crush>
+        <Hack>15.0</Hack>
+      </Damage>
+    </Entity>
+  </Resistance>
+  <Vision>
+    <Range>100</Range>
+  </Vision>
+  <Attack>
+    <Ranged>
+      <AttackName>7.5 cm PaK 40</AttackName>
+      <Damage>
+        <Pierce>0.0</Pierce>
+        <Crush>410.0</Crush>
+      </Damage>
+      <MaxRange>165.0</MaxRange>
+      
+      <PrepareTime>800</PrepareTime>
+      <RepeatTime>6000</RepeatTime>
+      <Projectile>
+        <Speed>320.0</Speed>
+        <Spread>1.1</Spread>
+        <Gravity>0</Gravity>
+        <FriendlyFire>false</FriendlyFire>
+        <LaunchPoint y="2"/>
+        <ActorName>projectiles/tank_shell.xml</ActorName>
+        <ImpactActorName>props/special/he_explosion.xml</ImpactActorName>
+        <ImpactAnimationLifetime>1.0</ImpactAnimationLifetime>
+      </Projectile>
+
+    </Ranged>
+  </Attack>
+
+
+
+
+
+
+
+  <Promotion disable=""/>
+
+  <Builder disable=""/>
+  <ResourceGatherer disable=""/>
+  <Repairable>
+    <RepairTimeRatio>3.0</RepairTimeRatio>
+  </Repairable>
+
+  <Pack>
+    <Entity>units/wehrmacht/artillery_pak40</Entity>
+    <Time>4000</Time>
+    <State>packed</State>
+  </Pack>
+  <VisualActor>
+    <Actor>units/wehrmacht/artillery_pak40_packed.xml</Actor>
+  </VisualActor>
+</Entity>

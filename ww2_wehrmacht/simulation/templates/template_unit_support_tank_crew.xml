@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_ranged">
+  <Builder>
+    <Rate>1.25</Rate>
+    <Entities datatype="tokens" replace=""/>
+  </Builder>
+  <Identity>
+    <Classes datatype="tokens">Human Organic Support TankCrew</Classes>
+    <VisibleClasses datatype="tokens">Support TankCrew</VisibleClasses>
+  </Identity>
+</Entity>

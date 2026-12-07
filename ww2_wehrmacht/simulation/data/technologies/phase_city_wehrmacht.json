@@ -1,0 +1,33 @@
+{
+	"genericName": "Division Phase",
+	"specificName": {
+		"wehrmacht": "Division"
+	},
+	"description": "The Regiment becomes a Division with full supply lines, panzers, a navy and a command bunker.",
+	"cost": {
+		"wood": 500,
+		"metal": 500
+	},
+	"requirements": {
+		"entity": {
+			"class": "Town",
+			"number": 2
+		}
+	},
+	"requirementsTooltip": "Requires 2 Town Structures.",
+	"supersedes": "phase_town_wehrmacht",
+	"replaces": [
+		"phase_city"
+	],
+	"icon": "city_phase.png",
+	"researchTime": 45,
+	"tooltip": "Advance to Division Phase, unlocking the Panzer Yard, Kriegsmarine Naval Base and Command Bunker.",
+	"modifications": [
+		{
+			"value": "Attack/Ranged/Damage/Pierce",
+			"multiply": 1.15,
+			"affects": "Structure"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_phase.xml"
+}

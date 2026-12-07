@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_arsenal">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>250</wood>
+      <stone>150</stone>
+      <metal>100</metal>
+    </Resources>
+  </Cost>
+  <Footprint>
+    <Square width="25.5" depth="17.5"/>
+    <Height>8.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="23.5" depth="15.5"/>
+  </Obstruction>
+  <Health>
+    <Max>3000</Max>
+  </Health>
+  <Identity>
+    <Civ>wehrmacht</Civ>
+    <GenericName>Panzerhof</GenericName>
+    <SpecificName>Panzerhof</SpecificName>
+    <Classes datatype="tokens">Arsenal Military Structure</Classes>
+    <Icon>structures/wehrmacht/arsenal.png</Icon>
+  </Identity>
+  <Trainer>
+    <Entities datatype="tokens">
+      units/wehrmacht/infantry_tank_crew
+      units/wehrmacht/armour_panzer3
+      units/wehrmacht/armour_panzer4
+      units/wehrmacht/armour_panther
+      units/wehrmacht/armour_tiger
+      units/wehrmacht/armour_tiger2
+      units/wehrmacht/armour_stug
+      units/wehrmacht/armour_marder
+      units/wehrmacht/armour_jagdpanther
+      units/wehrmacht/armour_puma
+      units/wehrmacht/armour_sdkfz251
+      units/wehrmacht/armour_wespe
+      -units/{civ}/champion_infantry_crossbowman
+      -units/{civ}/siege_scorpio_packed
+      -units/{civ}/siege_polybolos_packed
+      -units/{civ}/siege_oxybeles_packed
+      -units/{civ}/siege_onager_packed
+      -units/{civ}/siege_lithobolos_packed
+      -units/{civ}/siege_ballista_packed
+      -units/{civ}/siege_ram
+      -units/{civ}/siege_tower
+    </Entities>
+  </Trainer>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -siege_attack
+      -siege_cost_time
+      -siege_health
+      -siege_pack_unpack
+      -siege_bolt_accuracy
+    </Technologies>
+  </Researcher>
+
+
+  <VisualActor>
+    <Actor>structures/wehrmacht/arsenal.xml</Actor>
+  </VisualActor>
+</Entity>

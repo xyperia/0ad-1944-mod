@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <group>
+    <variant frequency="1" name="Effect">
+      <particles file="ww2/muzzle_flash_flame.xml"/>
+    </variant>
+  </group>
+</actor>

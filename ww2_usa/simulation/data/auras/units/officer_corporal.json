@@ -1,0 +1,11 @@
+{
+	"type": "range",
+	"radius": 15,
+	"affects": ["Infantry"],
+	"modifications": [
+		{ "value": "Attack/Ranged/RepeatTime", "multiply": 0.85 }
+	],
+	"auraName": "Fire Discipline",
+	"auraDescription": "Nearby squad infantry +15% rate of fire.",
+	"overlayIcon": "art/textures/ui/session/auras/attack_bonus.png"
+}
