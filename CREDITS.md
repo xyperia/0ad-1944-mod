@@ -21,6 +21,11 @@ The models, textures, animations and WWII audio in all mods are adapted from the
 - Japanese voice clips: the three Spring: 1944 clips (`JPN_GEN_OK1/2`, `JPN_GEN_SELECT1`), re-used for every voice action.
 - Music: public-domain recordings from Wikimedia Commons: Kimigayo and Kimigayo March (1909 recording) and Gunkan Koshinkyoku (1913 recording by Fumiko Nosho, composed by Tokichi Setoguchi).
 
+### Red Army 1944 (`ww2_ussr`)
+- Soviet small arms, cannons, Katyusha rockets, vehicle engines and explosions from the Spring: 1944 sound library (`RUS_*`).
+- Russian infantry and tank-crew voice clips: Spring: 1944 Russian voice set (`sounds/RUS/Infantry`, `sounds/RUS/Tank`).
+- Music: *Farewell of Slavianka* (Vasily Agapkin, 1912; public domain), two recordings by the United States Coast Guard Band (US government works) from Wikimedia Commons.
+
 ### Shared
 - Generic death, building collapse and ricochet sounds referenced from the 0 A.D. Public mod (Wildfire Games).
 - Bullet impact sounds (dirt hits, metal hits): synthesized for these mods (`generate_bullet_impact_sounds.py`).
@@ -58,6 +63,12 @@ The models, textures, animations and WWII audio in all mods are adapted from the
 - Infantry, tanks, guns, trucks, boats and the Ki-43 and Ki-51 aircraft: Spring: 1944 `JPN*` models and textures. HQ, barracks, tank and gun yards, tents and storage: Spring: 1944 `JPN*` buildings.
 - Command Bunker: Spring: 1944 `GERBarracksBunker` geometry with new baked textures.
 - Airstrip, Naval Base, Field Hospital, MG Bunker, watchtower and props: scripted in Blender for this mod (`blender_bakes.py`, `blender_models.py`), AI-assisted.
+
+### Red Army 1944 (`ww2_ussr`)
+- Infantry, tanks, self-propelled guns, guns, trucks and the 15-ton Army tender: Spring: 1944 `RUS*` models and textures. Headquarters, field kitchen, barracks, tank and artillery yards and the sandbag MG wall tower: Spring: 1944 `RUS*` buildings. Dugout, supply depot, railhead depot and walls: Spring: 1944 `GEN*` models.
+- Li-2 transport: the Spring: 1944 `USC47` mesh (the Li-2 is the licence-built DC-3), retextured.
+- Command Bunker: Spring: 1944 `GERBarracksBunker` geometry with new baked textures.
+- River Flotilla Pier, Field Hospital, MG bunker, watchtower and props: scripted in Blender for this mod (`blender_bakes.py`, `blender_models.py`), AI-assisted. Shoulder boards, Zhukov's service cap and the red-star banner: drawn for this mod (`textures.py`).
 
 ### Shared
 - Naval Base rubble and foundations in all mods are the 0 A.D. Public mod's dock ones (Wildfire Games), referenced by path.
